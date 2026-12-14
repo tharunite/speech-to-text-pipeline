@@ -1,0 +1,4645 @@
+{
+  "audio": "/downloads/portfolio/projects/speech-to-text-pipeline/samples/audio/long-mixed.wav",
+  "audio_digest": "6391503789aa",
+  "model": "base.en",
+  "compute_type": "int8",
+  "language": "en",
+  "beam_size": 5,
+  "duration_sec": 355.71,
+  "text": "Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.\nNor is Mr. Quilter's manner less interesting than his matter.\nHe tells us that at this festive season of the year, with Christmas and roast beef looming\nbefore us, similes drawn from eating and its results occur most readily to the mind.\nHe has grieved doubts whether Sir Frederick Layton's work is really Greek after all, and\ncan discover in it but little of rocky Ithaca.\nLynille's pictures are a sort of up guards and atom paintings, and Mason's exquisite\nidols are as national as a jingo poem.\nMr. Burkett Foster's landscapes smile at one much in the same way that Mr. Carker used\nMr. Flash's teeth.\nAnd Mr. John Collier gives his sitter a cheerful slap on the back, before he says, like a shampoo\nor a Turkish bath.\nNext man, it is obviously unnecessary for us to point out how luminous these criticisms\nare, how delicate in expression.\nUnder general principles of art, Mr. Quilter writes with equal lucidity.\npainting, he tells us, is of a different quality to mathematics, and finish in art is adding\nmore factor.\nAs for etchings, they are of two kinds, British and foreign.\nHe laments most bitterly the divorce that has been made between decorative art and what\nwhat we usually call pictures, makes a customary appeal to the last judgment and reminds us\nthat in the great days of art Michelangelo was the finished\nwas the finishing upholsterer.\nwell whatever it was last week then yeah it's changed the contents of the same\nwindow like from transcription to summary actually is the code accessible like\nthe the GUI stuff that you've done so if there's a so it'll be a choice from the\nmenu but yeah exactly the progress report is June 23rd\nMr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.\nNor is Mr. Quilter's manner less interesting than his matter.\nHe tells us that at this festive season of the year, with Christmas and rose beef looming\nblooming before us, similes drawn from eating and its results occur most readily to the\nmind.\nHe has grieved doubts whether Sir Frederick Layton's work is really Greek after all, and\ncan discover in it but little of rocky Ithaca.\nLynille's pictures are a sort of up guards and atom paintings, and Mason's exquisite\nwith it all as international as a jingo poem.\nMr. Burkett fosters landscapes, smile at one, much in the same way that Mr. Carkerer used\nto flash his teeth.\nAnd Mr. John Collier gives his sitter a cheerful slap on the back, before he says, like a shampoo\nor a Turkish bath.\nNext man, it is obviously unnecessary for us to point out how luminous these criticisms\ncriticisms are, how delicate in expression.\nUnder general principles of art, Mr. Quilter writes with equal lucidity.\nPainting he tells us is of a different quality to mathematics, and finish in art is adding\nmore fact.\nAs for etchings, there are two kinds, British and foreign.\nHe laments most bitterly.\nmost bitterly, the divorce that has been made between decorative art and what we usually\ncall pictures, makes a customary appeal to the last judgment and reminds us that in the\ngreat days of art Michelangelo was the furnishing upholsterer.\nYou open the window, you read through it, you might click on, you know, close it against\nstraightaway. I mean if you already started on doing stuff I guess we can, we\ndon't know, we're not actually sure what the user wants for that but it's\ninteresting so why don't give it to him. Probably just two or three of\nwhatever they're looking at like dialing next to whatever\nwell whatever it was last week then yeah it changed the contents of the same\nwindow like from the transcription to summary\nto somebody actually is the code accessible like the the GUI stuff that\nyou've done so if there's a deal so it'll be a choice from the menu but yeah\nexactly the progress report is June 23rd\nwell it'll be you know still limited version of you know the next query",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.02,
+      "text": "Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.",
+      "id": 0
+    },
+    {
+      "start": 7.24,
+      "end": 10.66,
+      "text": "Nor is Mr. Quilter's manner less interesting than his matter.",
+      "id": 1
+    },
+    {
+      "start": 12.68,
+      "end": 18.12,
+      "text": "He tells us that at this festive season of the year, with Christmas and roast beef looming",
+      "id": 2
+    },
+    {
+      "start": 18.12,
+      "end": 23.86,
+      "text": "before us, similes drawn from eating and its results occur most readily to the mind.",
+      "id": 3
+    },
+    {
+      "start": 25.2,
+      "end": 31.46,
+      "text": "He has grieved doubts whether Sir Frederick Layton's work is really Greek after all, and",
+      "id": 4
+    },
+    {
+      "start": 31.46,
+      "end": 34.52,
+      "text": "can discover in it but little of rocky Ithaca.",
+      "id": 5
+    },
+    {
+      "start": 36.28,
+      "end": 42.3,
+      "text": "Lynille's pictures are a sort of up guards and atom paintings, and Mason's exquisite",
+      "id": 6
+    },
+    {
+      "start": 42.3,
+      "end": 45.38,
+      "text": "idols are as national as a jingo poem.",
+      "id": 7
+    },
+    {
+      "start": 47.46,
+      "end": 53.04,
+      "text": "Mr. Burkett Foster's landscapes smile at one much in the same way that Mr. Carker used",
+      "id": 8
+    },
+    {
+      "start": 53.04,
+      "end": 54.1,
+      "text": "Mr. Flash's teeth.",
+      "id": 9
+    },
+    {
+      "start": 54.72,
+      "end": 62.19,
+      "text": "And Mr. John Collier gives his sitter a cheerful slap on the back, before he says, like a shampoo",
+      "id": 10
+    },
+    {
+      "start": 62.19,
+      "end": 63.29,
+      "text": "or a Turkish bath.",
+      "id": 11
+    },
+    {
+      "start": 64.05,
+      "end": 70.95,
+      "text": "Next man, it is obviously unnecessary for us to point out how luminous these criticisms",
+      "id": 12
+    },
+    {
+      "start": 71.51,
+      "end": 74.05,
+      "text": "are, how delicate in expression.",
+      "id": 13
+    },
+    {
+      "start": 75.69,
+      "end": 80.45,
+      "text": "Under general principles of art, Mr. Quilter writes with equal lucidity.",
+      "id": 14
+    },
+    {
+      "start": 82.05,
+      "end": 89.67,
+      "text": "painting, he tells us, is of a different quality to mathematics, and finish in art is adding",
+      "id": 15
+    },
+    {
+      "start": 89.67,
+      "end": 90.55,
+      "text": "more factor.",
+      "id": 16
+    },
+    {
+      "start": 92.35,
+      "end": 96.27,
+      "text": "As for etchings, they are of two kinds, British and foreign.",
+      "id": 17
+    },
+    {
+      "start": 98.03,
+      "end": 104.21,
+      "text": "He laments most bitterly the divorce that has been made between decorative art and what",
+      "id": 18
+    },
+    {
+      "start": 104.21,
+      "end": 110.21,
+      "text": "what we usually call pictures, makes a customary appeal to the last judgment and reminds us",
+      "id": 19
+    },
+    {
+      "start": 110.21,
+      "end": 114.21,
+      "text": "that in the great days of art Michelangelo was the finished",
+      "id": 20
+    },
+    {
+      "start": 113.74,
+      "end": 115.39,
+      "text": "was the finishing upholsterer.",
+      "id": 21
+    },
+    {
+      "start": 144.09,
+      "end": 151.71,
+      "text": "well whatever it was last week then yeah it's changed the contents of the same",
+      "id": 22
+    },
+    {
+      "start": 151.71,
+      "end": 156.91,
+      "text": "window like from transcription to summary actually is the code accessible like",
+      "id": 23
+    },
+    {
+      "start": 156.91,
+      "end": 161.47,
+      "text": "the the GUI stuff that you've done so if there's a so it'll be a choice from the",
+      "id": 24
+    },
+    {
+      "start": 161.47,
+      "end": 168.87,
+      "text": "menu but yeah exactly the progress report is June 23rd",
+      "id": 25
+    },
+    {
+      "start": 177.9,
+      "end": 182.9,
+      "text": "Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.",
+      "id": 26
+    },
+    {
+      "start": 184.52,
+      "end": 188.52,
+      "text": "Nor is Mr. Quilter's manner less interesting than his matter.",
+      "id": 27
+    },
+    {
+      "start": 189.94,
+      "end": 195.94,
+      "text": "He tells us that at this festive season of the year, with Christmas and rose beef looming",
+      "id": 28
+    },
+    {
+      "start": 195.94,
+      "end": 201.46,
+      "text": "blooming before us, similes drawn from eating and its results occur most readily to the",
+      "id": 29
+    },
+    {
+      "start": 201.46,
+      "end": 201.72,
+      "text": "mind.",
+      "id": 30
+    },
+    {
+      "start": 203.54,
+      "end": 209.3,
+      "text": "He has grieved doubts whether Sir Frederick Layton's work is really Greek after all, and",
+      "id": 31
+    },
+    {
+      "start": 209.3,
+      "end": 212.32,
+      "text": "can discover in it but little of rocky Ithaca.",
+      "id": 32
+    },
+    {
+      "start": 214.14,
+      "end": 220.14,
+      "text": "Lynille's pictures are a sort of up guards and atom paintings, and Mason's exquisite",
+      "id": 33
+    },
+    {
+      "start": 220.14,
+      "end": 223.22,
+      "text": "with it all as international as a jingo poem.",
+      "id": 34
+    },
+    {
+      "start": 224.84,
+      "end": 230.9,
+      "text": "Mr. Burkett fosters landscapes, smile at one, much in the same way that Mr. Carkerer used",
+      "id": 35
+    },
+    {
+      "start": 230.9,
+      "end": 231.96,
+      "text": "to flash his teeth.",
+      "id": 36
+    },
+    {
+      "start": 233.3,
+      "end": 240.04,
+      "text": "And Mr. John Collier gives his sitter a cheerful slap on the back, before he says, like a shampoo",
+      "id": 37
+    },
+    {
+      "start": 240.04,
+      "end": 241.14,
+      "text": "or a Turkish bath.",
+      "id": 38
+    },
+    {
+      "start": 241.92,
+      "end": 248.78,
+      "text": "Next man, it is obviously unnecessary for us to point out how luminous these criticisms",
+      "id": 39
+    },
+    {
+      "start": 248.78,
+      "end": 251.88,
+      "text": "criticisms are, how delicate in expression.",
+      "id": 40
+    },
+    {
+      "start": 253.76,
+      "end": 258.3,
+      "text": "Under general principles of art, Mr. Quilter writes with equal lucidity.",
+      "id": 41
+    },
+    {
+      "start": 259.98,
+      "end": 267.54,
+      "text": "Painting he tells us is of a different quality to mathematics, and finish in art is adding",
+      "id": 42
+    },
+    {
+      "start": 267.54,
+      "end": 268.38,
+      "text": "more fact.",
+      "id": 43
+    },
+    {
+      "start": 270.46,
+      "end": 274.12,
+      "text": "As for etchings, there are two kinds, British and foreign.",
+      "id": 44
+    },
+    {
+      "start": 275.6,
+      "end": 277.58,
+      "text": "He laments most bitterly.",
+      "id": 45
+    },
+    {
+      "start": 277.15,
+      "end": 282.52,
+      "text": "most bitterly, the divorce that has been made between decorative art and what we usually",
+      "id": 46
+    },
+    {
+      "start": 282.52,
+      "end": 288.76,
+      "text": "call pictures, makes a customary appeal to the last judgment and reminds us that in the",
+      "id": 47
+    },
+    {
+      "start": 288.76,
+      "end": 293.24,
+      "text": "great days of art Michelangelo was the furnishing upholsterer.",
+      "id": 48
+    },
+    {
+      "start": 294.06,
+      "end": 298.42,
+      "text": "You open the window, you read through it, you might click on, you know, close it against",
+      "id": 49
+    },
+    {
+      "start": 298.42,
+      "end": 306.22,
+      "text": "straightaway. I mean if you already started on doing stuff I guess we can, we",
+      "id": 50
+    },
+    {
+      "start": 306.22,
+      "end": 309.18,
+      "text": "don't know, we're not actually sure what the user wants for that but it's",
+      "id": 51
+    },
+    {
+      "start": 309.18,
+      "end": 313.46,
+      "text": "interesting so why don't give it to him. Probably just two or three of",
+      "id": 52
+    },
+    {
+      "start": 313.46,
+      "end": 316.2,
+      "text": "whatever they're looking at like dialing next to whatever",
+      "id": 53
+    },
+    {
+      "start": 321.98,
+      "end": 329.56,
+      "text": "well whatever it was last week then yeah it changed the contents of the same",
+      "id": 54
+    },
+    {
+      "start": 329.56,
+      "end": 331.64,
+      "text": "window like from the transcription to summary",
+      "id": 55
+    },
+    {
+      "start": 331.56,
+      "end": 336.31,
+      "text": "to somebody actually is the code accessible like the the GUI stuff that",
+      "id": 56
+    },
+    {
+      "start": 336.31,
+      "end": 340.69,
+      "text": "you've done so if there's a deal so it'll be a choice from the menu but yeah",
+      "id": 57
+    },
+    {
+      "start": 340.69,
+      "end": 346.73,
+      "text": "exactly the progress report is June 23rd",
+      "id": 58
+    },
+    {
+      "start": 349.35,
+      "end": 354.29,
+      "text": "well it'll be you know still limited version of you know the next query",
+      "id": 59
+    }
+  ],
+  "words": [
+    {
+      "word": "Mr.",
+      "start": 0.0,
+      "end": 0.72,
+      "probability": 0.584
+    },
+    {
+      "word": "Quilter",
+      "start": 0.9,
+      "end": 1.14,
+      "probability": 0.964
+    },
+    {
+      "word": "is",
+      "start": 1.14,
+      "end": 1.36,
+      "probability": 0.993
+    },
+    {
+      "word": "the",
+      "start": 1.36,
+      "end": 1.48,
+      "probability": 0.996
+    },
+    {
+      "word": "apostle",
+      "start": 1.48,
+      "end": 1.82,
+      "probability": 0.841
+    },
+    {
+      "word": "of",
+      "start": 1.82,
+      "end": 2.24,
+      "probability": 0.997
+    },
+    {
+      "word": "the",
+      "start": 2.24,
+      "end": 2.32,
+      "probability": 0.994
+    },
+    {
+      "word": "middle",
+      "start": 2.32,
+      "end": 2.52,
+      "probability": 0.846
+    },
+    {
+      "word": "classes,",
+      "start": 2.52,
+      "end": 2.86,
+      "probability": 0.874
+    },
+    {
+      "word": "and",
+      "start": 3.36,
+      "end": 3.4,
+      "probability": 0.993
+    },
+    {
+      "word": "we",
+      "start": 3.4,
+      "end": 3.56,
+      "probability": 0.998
+    },
+    {
+      "word": "are",
+      "start": 3.56,
+      "end": 3.64,
+      "probability": 0.906
+    },
+    {
+      "word": "glad",
+      "start": 3.64,
+      "end": 3.9,
+      "probability": 0.999
+    },
+    {
+      "word": "to",
+      "start": 3.9,
+      "end": 4.14,
+      "probability": 0.994
+    },
+    {
+      "word": "welcome",
+      "start": 4.14,
+      "end": 4.4,
+      "probability": 0.998
+    },
+    {
+      "word": "his",
+      "start": 4.4,
+      "end": 4.74,
+      "probability": 0.97
+    },
+    {
+      "word": "gospel.",
+      "start": 4.74,
+      "end": 5.02,
+      "probability": 0.714
+    },
+    {
+      "word": "Nor",
+      "start": 6.94,
+      "end": 7.26,
+      "probability": 0.826
+    },
+    {
+      "word": "is",
+      "start": 7.26,
+      "end": 7.5,
+      "probability": 0.995
+    },
+    {
+      "word": "Mr.",
+      "start": 7.5,
+      "end": 7.86,
+      "probability": 0.996
+    },
+    {
+      "word": "Quilter's",
+      "start": 7.94,
+      "end": 8.36,
+      "probability": 0.994
+    },
+    {
+      "word": "manner",
+      "start": 8.36,
+      "end": 8.56,
+      "probability": 0.942
+    },
+    {
+      "word": "less",
+      "start": 8.56,
+      "end": 9.0,
+      "probability": 0.994
+    },
+    {
+      "word": "interesting",
+      "start": 9.0,
+      "end": 9.3,
+      "probability": 0.994
+    },
+    {
+      "word": "than",
+      "start": 9.3,
+      "end": 9.98,
+      "probability": 0.989
+    },
+    {
+      "word": "his",
+      "start": 9.98,
+      "end": 10.22,
+      "probability": 0.993
+    },
+    {
+      "word": "matter.",
+      "start": 10.22,
+      "end": 10.66,
+      "probability": 0.777
+    },
+    {
+      "word": "He",
+      "start": 12.38,
+      "end": 12.7,
+      "probability": 0.975
+    },
+    {
+      "word": "tells",
+      "start": 12.7,
+      "end": 12.92,
+      "probability": 0.993
+    },
+    {
+      "word": "us",
+      "start": 12.92,
+      "end": 13.18,
+      "probability": 0.998
+    },
+    {
+      "word": "that",
+      "start": 13.18,
+      "end": 13.54,
+      "probability": 0.994
+    },
+    {
+      "word": "at",
+      "start": 13.54,
+      "end": 13.78,
+      "probability": 0.872
+    },
+    {
+      "word": "this",
+      "start": 13.78,
+      "end": 13.98,
+      "probability": 0.987
+    },
+    {
+      "word": "festive",
+      "start": 13.98,
+      "end": 14.28,
+      "probability": 0.997
+    },
+    {
+      "word": "season",
+      "start": 14.28,
+      "end": 14.94,
+      "probability": 0.996
+    },
+    {
+      "word": "of",
+      "start": 14.94,
+      "end": 15.2,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 15.2,
+      "end": 15.36,
+      "probability": 0.997
+    },
+    {
+      "word": "year,",
+      "start": 15.36,
+      "end": 15.62,
+      "probability": 0.976
+    },
+    {
+      "word": "with",
+      "start": 16.28,
+      "end": 16.38,
+      "probability": 0.991
+    },
+    {
+      "word": "Christmas",
+      "start": 16.38,
+      "end": 16.76,
+      "probability": 0.851
+    },
+    {
+      "word": "and",
+      "start": 16.76,
+      "end": 17.16,
+      "probability": 0.973
+    },
+    {
+      "word": "roast",
+      "start": 17.16,
+      "end": 17.38,
+      "probability": 0.542
+    },
+    {
+      "word": "beef",
+      "start": 17.38,
+      "end": 17.76,
+      "probability": 0.995
+    },
+    {
+      "word": "looming",
+      "start": 17.76,
+      "end": 18.12,
+      "probability": 0.87
+    },
+    {
+      "word": "before",
+      "start": 18.12,
+      "end": 18.54,
+      "probability": 0.988
+    },
+    {
+      "word": "us,",
+      "start": 18.54,
+      "end": 18.9,
+      "probability": 0.999
+    },
+    {
+      "word": "similes",
+      "start": 19.48,
+      "end": 20.14,
+      "probability": 0.75
+    },
+    {
+      "word": "drawn",
+      "start": 20.14,
+      "end": 20.5,
+      "probability": 0.996
+    },
+    {
+      "word": "from",
+      "start": 20.5,
+      "end": 20.78,
+      "probability": 0.996
+    },
+    {
+      "word": "eating",
+      "start": 20.78,
+      "end": 21.04,
+      "probability": 0.978
+    },
+    {
+      "word": "and",
+      "start": 21.04,
+      "end": 21.42,
+      "probability": 0.834
+    },
+    {
+      "word": "its",
+      "start": 21.42,
+      "end": 21.58,
+      "probability": 0.989
+    },
+    {
+      "word": "results",
+      "start": 21.58,
+      "end": 21.92,
+      "probability": 0.991
+    },
+    {
+      "word": "occur",
+      "start": 21.92,
+      "end": 22.36,
+      "probability": 0.994
+    },
+    {
+      "word": "most",
+      "start": 22.36,
+      "end": 22.78,
+      "probability": 0.981
+    },
+    {
+      "word": "readily",
+      "start": 22.78,
+      "end": 23.1,
+      "probability": 0.999
+    },
+    {
+      "word": "to",
+      "start": 23.1,
+      "end": 23.48,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 23.48,
+      "end": 23.62,
+      "probability": 0.994
+    },
+    {
+      "word": "mind.",
+      "start": 23.62,
+      "end": 23.86,
+      "probability": 0.901
+    },
+    {
+      "word": "He",
+      "start": 25.2,
+      "end": 25.88,
+      "probability": 0.657
+    },
+    {
+      "word": "has",
+      "start": 25.88,
+      "end": 26.08,
+      "probability": 0.985
+    },
+    {
+      "word": "grieved",
+      "start": 26.08,
+      "end": 26.38,
+      "probability": 0.609
+    },
+    {
+      "word": "doubts",
+      "start": 26.38,
+      "end": 26.74,
+      "probability": 0.933
+    },
+    {
+      "word": "whether",
+      "start": 26.74,
+      "end": 27.16,
+      "probability": 0.965
+    },
+    {
+      "word": "Sir",
+      "start": 27.16,
+      "end": 27.56,
+      "probability": 0.884
+    },
+    {
+      "word": "Frederick",
+      "start": 27.56,
+      "end": 27.88,
+      "probability": 0.815
+    },
+    {
+      "word": "Layton's",
+      "start": 27.88,
+      "end": 28.46,
+      "probability": 0.892
+    },
+    {
+      "word": "work",
+      "start": 28.46,
+      "end": 28.7,
+      "probability": 0.998
+    },
+    {
+      "word": "is",
+      "start": 28.7,
+      "end": 28.94,
+      "probability": 0.998
+    },
+    {
+      "word": "really",
+      "start": 28.94,
+      "end": 29.32,
+      "probability": 0.929
+    },
+    {
+      "word": "Greek",
+      "start": 29.32,
+      "end": 29.76,
+      "probability": 0.944
+    },
+    {
+      "word": "after",
+      "start": 29.76,
+      "end": 30.3,
+      "probability": 0.89
+    },
+    {
+      "word": "all,",
+      "start": 30.3,
+      "end": 30.6,
+      "probability": 0.921
+    },
+    {
+      "word": "and",
+      "start": 31.22,
+      "end": 31.46,
+      "probability": 0.993
+    },
+    {
+      "word": "can",
+      "start": 31.46,
+      "end": 31.64,
+      "probability": 0.998
+    },
+    {
+      "word": "discover",
+      "start": 31.64,
+      "end": 32.0,
+      "probability": 0.995
+    },
+    {
+      "word": "in",
+      "start": 32.0,
+      "end": 32.34,
+      "probability": 0.982
+    },
+    {
+      "word": "it",
+      "start": 32.34,
+      "end": 32.44,
+      "probability": 0.994
+    },
+    {
+      "word": "but",
+      "start": 32.44,
+      "end": 32.68,
+      "probability": 0.941
+    },
+    {
+      "word": "little",
+      "start": 32.68,
+      "end": 32.94,
+      "probability": 0.974
+    },
+    {
+      "word": "of",
+      "start": 32.94,
+      "end": 33.32,
+      "probability": 0.994
+    },
+    {
+      "word": "rocky",
+      "start": 33.32,
+      "end": 33.76,
+      "probability": 0.531
+    },
+    {
+      "word": "Ithaca.",
+      "start": 33.76,
+      "end": 34.52,
+      "probability": 0.884
+    },
+    {
+      "word": "Lynille's",
+      "start": 36.28,
+      "end": 36.96,
+      "probability": 0.545
+    },
+    {
+      "word": "pictures",
+      "start": 36.96,
+      "end": 37.14,
+      "probability": 0.973
+    },
+    {
+      "word": "are",
+      "start": 37.14,
+      "end": 37.76,
+      "probability": 0.995
+    },
+    {
+      "word": "a",
+      "start": 37.76,
+      "end": 37.94,
+      "probability": 0.739
+    },
+    {
+      "word": "sort",
+      "start": 37.94,
+      "end": 38.16,
+      "probability": 0.993
+    },
+    {
+      "word": "of",
+      "start": 38.16,
+      "end": 38.32,
+      "probability": 0.995
+    },
+    {
+      "word": "up",
+      "start": 38.32,
+      "end": 38.9,
+      "probability": 0.595
+    },
+    {
+      "word": "guards",
+      "start": 38.9,
+      "end": 39.2,
+      "probability": 0.401
+    },
+    {
+      "word": "and",
+      "start": 39.2,
+      "end": 39.52,
+      "probability": 0.922
+    },
+    {
+      "word": "atom",
+      "start": 39.52,
+      "end": 39.76,
+      "probability": 0.657
+    },
+    {
+      "word": "paintings,",
+      "start": 39.76,
+      "end": 40.4,
+      "probability": 0.973
+    },
+    {
+      "word": "and",
+      "start": 41.04,
+      "end": 41.36,
+      "probability": 0.998
+    },
+    {
+      "word": "Mason's",
+      "start": 41.36,
+      "end": 41.88,
+      "probability": 0.87
+    },
+    {
+      "word": "exquisite",
+      "start": 41.88,
+      "end": 42.3,
+      "probability": 0.999
+    },
+    {
+      "word": "idols",
+      "start": 42.3,
+      "end": 42.78,
+      "probability": 0.218
+    },
+    {
+      "word": "are",
+      "start": 42.78,
+      "end": 43.24,
+      "probability": 0.994
+    },
+    {
+      "word": "as",
+      "start": 43.24,
+      "end": 43.56,
+      "probability": 0.991
+    },
+    {
+      "word": "national",
+      "start": 43.56,
+      "end": 44.18,
+      "probability": 0.949
+    },
+    {
+      "word": "as",
+      "start": 44.18,
+      "end": 44.52,
+      "probability": 0.992
+    },
+    {
+      "word": "a",
+      "start": 44.52,
+      "end": 44.66,
+      "probability": 0.988
+    },
+    {
+      "word": "jingo",
+      "start": 44.66,
+      "end": 45.0,
+      "probability": 0.808
+    },
+    {
+      "word": "poem.",
+      "start": 45.0,
+      "end": 45.38,
+      "probability": 0.999
+    },
+    {
+      "word": "Mr.",
+      "start": 47.22,
+      "end": 47.56,
+      "probability": 0.964
+    },
+    {
+      "word": "Burkett",
+      "start": 47.72,
+      "end": 47.9,
+      "probability": 0.618
+    },
+    {
+      "word": "Foster's",
+      "start": 47.9,
+      "end": 48.48,
+      "probability": 0.869
+    },
+    {
+      "word": "landscapes",
+      "start": 48.48,
+      "end": 48.9,
+      "probability": 0.928
+    },
+    {
+      "word": "smile",
+      "start": 48.9,
+      "end": 49.66,
+      "probability": 0.982
+    },
+    {
+      "word": "at",
+      "start": 49.66,
+      "end": 50.04,
+      "probability": 0.987
+    },
+    {
+      "word": "one",
+      "start": 50.04,
+      "end": 50.3,
+      "probability": 0.996
+    },
+    {
+      "word": "much",
+      "start": 50.3,
+      "end": 50.62,
+      "probability": 0.912
+    },
+    {
+      "word": "in",
+      "start": 50.62,
+      "end": 50.86,
+      "probability": 0.993
+    },
+    {
+      "word": "the",
+      "start": 50.86,
+      "end": 50.98,
+      "probability": 0.998
+    },
+    {
+      "word": "same",
+      "start": 50.98,
+      "end": 51.2,
+      "probability": 0.998
+    },
+    {
+      "word": "way",
+      "start": 51.2,
+      "end": 51.48,
+      "probability": 0.98
+    },
+    {
+      "word": "that",
+      "start": 51.48,
+      "end": 51.7,
+      "probability": 0.935
+    },
+    {
+      "word": "Mr.",
+      "start": 51.7,
+      "end": 51.94,
+      "probability": 0.991
+    },
+    {
+      "word": "Carker",
+      "start": 52.22,
+      "end": 52.46,
+      "probability": 0.476
+    },
+    {
+      "word": "used",
+      "start": 52.46,
+      "end": 53.04,
+      "probability": 0.967
+    },
+    {
+      "word": "Mr.",
+      "start": 53.04,
+      "end": 53.26,
+      "probability": 0.802
+    },
+    {
+      "word": "Flash's",
+      "start": 53.52,
+      "end": 53.76,
+      "probability": 0.944
+    },
+    {
+      "word": "teeth.",
+      "start": 53.76,
+      "end": 54.1,
+      "probability": 0.99
+    },
+    {
+      "word": "Mr.",
+      "start": 55.69,
+      "end": 55.85,
+      "probability": 0.948
+    },
+    {
+      "word": "John",
+      "start": 56.21,
+      "end": 56.23,
+      "probability": 0.905
+    },
+    {
+      "word": "Collier",
+      "start": 56.23,
+      "end": 56.73,
+      "probability": 0.817
+    },
+    {
+      "word": "gives",
+      "start": 56.73,
+      "end": 57.29,
+      "probability": 0.979
+    },
+    {
+      "word": "his",
+      "start": 57.29,
+      "end": 57.57,
+      "probability": 0.951
+    },
+    {
+      "word": "sitter",
+      "start": 57.57,
+      "end": 57.91,
+      "probability": 0.951
+    },
+    {
+      "word": "a",
+      "start": 57.91,
+      "end": 58.15,
+      "probability": 0.994
+    },
+    {
+      "word": "cheerful",
+      "start": 58.15,
+      "end": 58.55,
+      "probability": 0.977
+    },
+    {
+      "word": "slap",
+      "start": 58.55,
+      "end": 59.19,
+      "probability": 0.97
+    },
+    {
+      "word": "on",
+      "start": 59.19,
+      "end": 59.43,
+      "probability": 0.826
+    },
+    {
+      "word": "the",
+      "start": 59.43,
+      "end": 59.57,
+      "probability": 0.998
+    },
+    {
+      "word": "back,",
+      "start": 59.57,
+      "end": 59.85,
+      "probability": 0.999
+    },
+    {
+      "word": "before",
+      "start": 60.27,
+      "end": 60.57,
+      "probability": 0.996
+    },
+    {
+      "word": "he",
+      "start": 60.57,
+      "end": 60.79,
+      "probability": 0.996
+    },
+    {
+      "word": "says,",
+      "start": 60.79,
+      "end": 61.01,
+      "probability": 0.898
+    },
+    {
+      "word": "like",
+      "start": 61.13,
+      "end": 61.47,
+      "probability": 0.911
+    },
+    {
+      "word": "a",
+      "start": 61.47,
+      "end": 61.63,
+      "probability": 0.985
+    },
+    {
+      "word": "shampoo",
+      "start": 61.63,
+      "end": 62.19,
+      "probability": 0.965
+    },
+    {
+      "word": "or",
+      "start": 62.19,
+      "end": 62.45,
+      "probability": 0.567
+    },
+    {
+      "word": "a",
+      "start": 62.45,
+      "end": 62.61,
+      "probability": 0.695
+    },
+    {
+      "word": "Turkish",
+      "start": 62.61,
+      "end": 62.93,
+      "probability": 0.792
+    },
+    {
+      "word": "bath.",
+      "start": 62.93,
+      "end": 63.29,
+      "probability": 0.991
+    },
+    {
+      "word": "Next",
+      "start": 64.05,
+      "end": 64.25,
+      "probability": 0.811
+    },
+    {
+      "word": "man,",
+      "start": 64.25,
+      "end": 64.55,
+      "probability": 0.356
+    },
+    {
+      "word": "it",
+      "start": 65.19,
+      "end": 65.77,
+      "probability": 0.871
+    },
+    {
+      "word": "is",
+      "start": 65.77,
+      "end": 66.71,
+      "probability": 0.989
+    },
+    {
+      "word": "obviously",
+      "start": 66.71,
+      "end": 67.33,
+      "probability": 0.978
+    },
+    {
+      "word": "unnecessary",
+      "start": 67.33,
+      "end": 67.69,
+      "probability": 0.985
+    },
+    {
+      "word": "for",
+      "start": 67.69,
+      "end": 68.51,
+      "probability": 0.986
+    },
+    {
+      "word": "us",
+      "start": 68.51,
+      "end": 68.67,
+      "probability": 0.998
+    },
+    {
+      "word": "to",
+      "start": 68.67,
+      "end": 68.83,
+      "probability": 0.998
+    },
+    {
+      "word": "point",
+      "start": 68.83,
+      "end": 69.09,
+      "probability": 0.998
+    },
+    {
+      "word": "out",
+      "start": 69.09,
+      "end": 69.33,
+      "probability": 0.997
+    },
+    {
+      "word": "how",
+      "start": 69.33,
+      "end": 69.57,
+      "probability": 0.989
+    },
+    {
+      "word": "luminous",
+      "start": 69.57,
+      "end": 70.27,
+      "probability": 0.994
+    },
+    {
+      "word": "these",
+      "start": 70.27,
+      "end": 70.49,
+      "probability": 0.993
+    },
+    {
+      "word": "criticisms",
+      "start": 70.49,
+      "end": 70.95,
+      "probability": 0.99
+    },
+    {
+      "word": "are,",
+      "start": 71.4,
+      "end": 71.75,
+      "probability": 0.999
+    },
+    {
+      "word": "how",
+      "start": 72.25,
+      "end": 72.47,
+      "probability": 0.968
+    },
+    {
+      "word": "delicate",
+      "start": 72.47,
+      "end": 73.13,
+      "probability": 0.998
+    },
+    {
+      "word": "in",
+      "start": 73.13,
+      "end": 73.55,
+      "probability": 0.78
+    },
+    {
+      "word": "expression.",
+      "start": 73.55,
+      "end": 74.05,
+      "probability": 0.987
+    },
+    {
+      "word": "Under",
+      "start": 75.69,
+      "end": 76.29,
+      "probability": 0.786
+    },
+    {
+      "word": "general",
+      "start": 76.29,
+      "end": 76.67,
+      "probability": 0.97
+    },
+    {
+      "word": "principles",
+      "start": 76.67,
+      "end": 77.09,
+      "probability": 0.995
+    },
+    {
+      "word": "of",
+      "start": 77.09,
+      "end": 77.55,
+      "probability": 0.998
+    },
+    {
+      "word": "art,",
+      "start": 77.55,
+      "end": 77.73,
+      "probability": 0.986
+    },
+    {
+      "word": "Mr.",
+      "start": 77.91,
+      "end": 78.15,
+      "probability": 0.945
+    },
+    {
+      "word": "Quilter",
+      "start": 78.35,
+      "end": 78.59,
+      "probability": 0.948
+    },
+    {
+      "word": "writes",
+      "start": 78.59,
+      "end": 79.05,
+      "probability": 0.983
+    },
+    {
+      "word": "with",
+      "start": 79.05,
+      "end": 79.33,
+      "probability": 0.993
+    },
+    {
+      "word": "equal",
+      "start": 79.33,
+      "end": 79.71,
+      "probability": 0.916
+    },
+    {
+      "word": "lucidity.",
+      "start": 79.71,
+      "end": 80.45,
+      "probability": 0.972
+    },
+    {
+      "word": "painting,",
+      "start": 82.05,
+      "end": 82.75,
+      "probability": 0.363
+    },
+    {
+      "word": "he",
+      "start": 83.09,
+      "end": 83.13,
+      "probability": 0.962
+    },
+    {
+      "word": "tells",
+      "start": 83.13,
+      "end": 83.37,
+      "probability": 0.98
+    },
+    {
+      "word": "us,",
+      "start": 83.37,
+      "end": 83.59,
+      "probability": 0.986
+    },
+    {
+      "word": "is",
+      "start": 83.87,
+      "end": 83.93,
+      "probability": 0.955
+    },
+    {
+      "word": "of",
+      "start": 83.93,
+      "end": 84.69,
+      "probability": 0.874
+    },
+    {
+      "word": "a",
+      "start": 84.69,
+      "end": 84.79,
+      "probability": 0.991
+    },
+    {
+      "word": "different",
+      "start": 84.79,
+      "end": 84.99,
+      "probability": 0.994
+    },
+    {
+      "word": "quality",
+      "start": 84.99,
+      "end": 85.39,
+      "probability": 0.993
+    },
+    {
+      "word": "to",
+      "start": 85.39,
+      "end": 85.83,
+      "probability": 0.995
+    },
+    {
+      "word": "mathematics,",
+      "start": 85.83,
+      "end": 86.07,
+      "probability": 0.974
+    },
+    {
+      "word": "and",
+      "start": 87.27,
+      "end": 87.37,
+      "probability": 0.992
+    },
+    {
+      "word": "finish",
+      "start": 87.37,
+      "end": 87.73,
+      "probability": 0.646
+    },
+    {
+      "word": "in",
+      "start": 87.73,
+      "end": 88.13,
+      "probability": 0.99
+    },
+    {
+      "word": "art",
+      "start": 88.13,
+      "end": 88.47,
+      "probability": 0.98
+    },
+    {
+      "word": "is",
+      "start": 88.47,
+      "end": 88.83,
+      "probability": 0.924
+    },
+    {
+      "word": "adding",
+      "start": 88.83,
+      "end": 89.67,
+      "probability": 0.829
+    },
+    {
+      "word": "more",
+      "start": 89.67,
+      "end": 90.11,
+      "probability": 0.997
+    },
+    {
+      "word": "factor.",
+      "start": 90.11,
+      "end": 90.55,
+      "probability": 0.417
+    },
+    {
+      "word": "As",
+      "start": 92.35,
+      "end": 92.61,
+      "probability": 0.937
+    },
+    {
+      "word": "for",
+      "start": 92.61,
+      "end": 92.81,
+      "probability": 0.994
+    },
+    {
+      "word": "etchings,",
+      "start": 92.81,
+      "end": 93.25,
+      "probability": 0.954
+    },
+    {
+      "word": "they",
+      "start": 93.63,
+      "end": 93.67,
+      "probability": 0.361
+    },
+    {
+      "word": "are",
+      "start": 93.67,
+      "end": 93.79,
+      "probability": 0.818
+    },
+    {
+      "word": "of",
+      "start": 93.79,
+      "end": 93.95,
+      "probability": 0.987
+    },
+    {
+      "word": "two",
+      "start": 93.95,
+      "end": 94.15,
+      "probability": 0.985
+    },
+    {
+      "word": "kinds,",
+      "start": 94.15,
+      "end": 94.53,
+      "probability": 0.97
+    },
+    {
+      "word": "British",
+      "start": 95.07,
+      "end": 95.31,
+      "probability": 0.972
+    },
+    {
+      "word": "and",
+      "start": 95.31,
+      "end": 96.03,
+      "probability": 0.973
+    },
+    {
+      "word": "foreign.",
+      "start": 96.03,
+      "end": 96.27,
+      "probability": 0.919
+    },
+    {
+      "word": "He",
+      "start": 98.03,
+      "end": 98.47,
+      "probability": 0.939
+    },
+    {
+      "word": "laments",
+      "start": 98.47,
+      "end": 98.81,
+      "probability": 0.912
+    },
+    {
+      "word": "most",
+      "start": 98.81,
+      "end": 99.25,
+      "probability": 0.967
+    },
+    {
+      "word": "bitterly",
+      "start": 99.25,
+      "end": 99.67,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 99.67,
+      "end": 100.15,
+      "probability": 0.823
+    },
+    {
+      "word": "divorce",
+      "start": 100.15,
+      "end": 100.43,
+      "probability": 0.966
+    },
+    {
+      "word": "that",
+      "start": 100.43,
+      "end": 100.75,
+      "probability": 0.984
+    },
+    {
+      "word": "has",
+      "start": 100.75,
+      "end": 100.95,
+      "probability": 0.988
+    },
+    {
+      "word": "been",
+      "start": 100.95,
+      "end": 101.15,
+      "probability": 0.998
+    },
+    {
+      "word": "made",
+      "start": 101.15,
+      "end": 101.43,
+      "probability": 0.999
+    },
+    {
+      "word": "between",
+      "start": 101.43,
+      "end": 101.85,
+      "probability": 0.998
+    },
+    {
+      "word": "decorative",
+      "start": 101.85,
+      "end": 102.17,
+      "probability": 0.948
+    },
+    {
+      "word": "art",
+      "start": 102.17,
+      "end": 102.79,
+      "probability": 0.994
+    },
+    {
+      "word": "and",
+      "start": 102.79,
+      "end": 103.29,
+      "probability": 0.927
+    },
+    {
+      "word": "what",
+      "start": 103.29,
+      "end": 104.21,
+      "probability": 0.885
+    },
+    {
+      "word": "what",
+      "start": 104.21,
+      "end": 104.21,
+      "probability": 0.217
+    },
+    {
+      "word": "we",
+      "start": 104.21,
+      "end": 104.35,
+      "probability": 0.991
+    },
+    {
+      "word": "usually",
+      "start": 104.35,
+      "end": 104.69,
+      "probability": 0.981
+    },
+    {
+      "word": "call",
+      "start": 104.69,
+      "end": 105.09,
+      "probability": 0.987
+    },
+    {
+      "word": "pictures,",
+      "start": 105.09,
+      "end": 105.49,
+      "probability": 0.875
+    },
+    {
+      "word": "makes",
+      "start": 106.43,
+      "end": 106.77,
+      "probability": 0.992
+    },
+    {
+      "word": "a",
+      "start": 106.77,
+      "end": 106.97,
+      "probability": 0.48
+    },
+    {
+      "word": "customary",
+      "start": 106.97,
+      "end": 107.33,
+      "probability": 0.965
+    },
+    {
+      "word": "appeal",
+      "start": 107.33,
+      "end": 108.03,
+      "probability": 0.999
+    },
+    {
+      "word": "to",
+      "start": 108.03,
+      "end": 108.39,
+      "probability": 0.996
+    },
+    {
+      "word": "the",
+      "start": 108.39,
+      "end": 108.49,
+      "probability": 0.984
+    },
+    {
+      "word": "last",
+      "start": 108.49,
+      "end": 108.71,
+      "probability": 0.962
+    },
+    {
+      "word": "judgment",
+      "start": 108.71,
+      "end": 109.07,
+      "probability": 0.848
+    },
+    {
+      "word": "and",
+      "start": 109.07,
+      "end": 109.51,
+      "probability": 0.901
+    },
+    {
+      "word": "reminds",
+      "start": 109.51,
+      "end": 109.79,
+      "probability": 0.992
+    },
+    {
+      "word": "us",
+      "start": 109.79,
+      "end": 110.21,
+      "probability": 0.986
+    },
+    {
+      "word": "that",
+      "start": 110.21,
+      "end": 110.55,
+      "probability": 0.991
+    },
+    {
+      "word": "in",
+      "start": 110.55,
+      "end": 110.75,
+      "probability": 0.951
+    },
+    {
+      "word": "the",
+      "start": 110.75,
+      "end": 110.89,
+      "probability": 0.986
+    },
+    {
+      "word": "great",
+      "start": 110.89,
+      "end": 111.09,
+      "probability": 0.956
+    },
+    {
+      "word": "days",
+      "start": 111.09,
+      "end": 111.51,
+      "probability": 0.994
+    },
+    {
+      "word": "of",
+      "start": 111.51,
+      "end": 111.81,
+      "probability": 0.998
+    },
+    {
+      "word": "art",
+      "start": 111.81,
+      "end": 112.09,
+      "probability": 0.96
+    },
+    {
+      "word": "Michelangelo",
+      "start": 112.09,
+      "end": 112.99,
+      "probability": 0.912
+    },
+    {
+      "word": "was",
+      "start": 112.99,
+      "end": 113.53,
+      "probability": 0.977
+    },
+    {
+      "word": "the",
+      "start": 113.53,
+      "end": 113.77,
+      "probability": 0.992
+    },
+    {
+      "word": "finished",
+      "start": 113.77,
+      "end": 114.21,
+      "probability": 0.073
+    },
+    {
+      "word": "finishing",
+      "start": 113.77,
+      "end": 114.51,
+      "probability": 0.553
+    },
+    {
+      "word": "upholsterer.",
+      "start": 114.51,
+      "end": 115.39,
+      "probability": 0.843
+    },
+    {
+      "word": "well",
+      "start": 144.09,
+      "end": 144.65,
+      "probability": 0.108
+    },
+    {
+      "word": "whatever",
+      "start": 144.65,
+      "end": 145.21,
+      "probability": 0.633
+    },
+    {
+      "word": "it",
+      "start": 145.21,
+      "end": 145.31,
+      "probability": 0.929
+    },
+    {
+      "word": "was",
+      "start": 145.31,
+      "end": 145.45,
+      "probability": 0.997
+    },
+    {
+      "word": "last",
+      "start": 145.45,
+      "end": 145.69,
+      "probability": 0.949
+    },
+    {
+      "word": "week",
+      "start": 145.69,
+      "end": 145.95,
+      "probability": 0.988
+    },
+    {
+      "word": "then",
+      "start": 145.95,
+      "end": 146.21,
+      "probability": 0.509
+    },
+    {
+      "word": "yeah",
+      "start": 146.21,
+      "end": 148.05,
+      "probability": 0.711
+    },
+    {
+      "word": "it's",
+      "start": 148.05,
+      "end": 148.67,
+      "probability": 0.523
+    },
+    {
+      "word": "changed",
+      "start": 148.67,
+      "end": 148.89,
+      "probability": 0.951
+    },
+    {
+      "word": "the",
+      "start": 148.89,
+      "end": 149.29,
+      "probability": 0.915
+    },
+    {
+      "word": "contents",
+      "start": 149.29,
+      "end": 151.15,
+      "probability": 0.97
+    },
+    {
+      "word": "of",
+      "start": 151.15,
+      "end": 151.41,
+      "probability": 0.98
+    },
+    {
+      "word": "the",
+      "start": 151.41,
+      "end": 151.55,
+      "probability": 0.993
+    },
+    {
+      "word": "same",
+      "start": 151.55,
+      "end": 151.71,
+      "probability": 0.979
+    },
+    {
+      "word": "window",
+      "start": 151.71,
+      "end": 151.99,
+      "probability": 0.992
+    },
+    {
+      "word": "like",
+      "start": 151.99,
+      "end": 152.51,
+      "probability": 0.944
+    },
+    {
+      "word": "from",
+      "start": 152.51,
+      "end": 152.81,
+      "probability": 0.992
+    },
+    {
+      "word": "transcription",
+      "start": 152.81,
+      "end": 153.25,
+      "probability": 0.736
+    },
+    {
+      "word": "to",
+      "start": 153.25,
+      "end": 153.59,
+      "probability": 0.979
+    },
+    {
+      "word": "summary",
+      "start": 153.59,
+      "end": 153.85,
+      "probability": 0.988
+    },
+    {
+      "word": "actually",
+      "start": 153.85,
+      "end": 154.81,
+      "probability": 0.792
+    },
+    {
+      "word": "is",
+      "start": 154.81,
+      "end": 155.21,
+      "probability": 0.978
+    },
+    {
+      "word": "the",
+      "start": 155.21,
+      "end": 155.47,
+      "probability": 0.998
+    },
+    {
+      "word": "code",
+      "start": 155.47,
+      "end": 156.03,
+      "probability": 0.991
+    },
+    {
+      "word": "accessible",
+      "start": 156.03,
+      "end": 156.43,
+      "probability": 0.998
+    },
+    {
+      "word": "like",
+      "start": 156.43,
+      "end": 156.91,
+      "probability": 0.955
+    },
+    {
+      "word": "the",
+      "start": 156.91,
+      "end": 157.11,
+      "probability": 0.996
+    },
+    {
+      "word": "the",
+      "start": 157.11,
+      "end": 157.65,
+      "probability": 0.693
+    },
+    {
+      "word": "GUI",
+      "start": 157.65,
+      "end": 157.83,
+      "probability": 0.975
+    },
+    {
+      "word": "stuff",
+      "start": 157.83,
+      "end": 158.31,
+      "probability": 0.993
+    },
+    {
+      "word": "that",
+      "start": 158.31,
+      "end": 158.45,
+      "probability": 0.963
+    },
+    {
+      "word": "you've",
+      "start": 158.45,
+      "end": 158.59,
+      "probability": 0.998
+    },
+    {
+      "word": "done",
+      "start": 158.59,
+      "end": 158.73,
+      "probability": 0.999
+    },
+    {
+      "word": "so",
+      "start": 158.73,
+      "end": 159.89,
+      "probability": 0.651
+    },
+    {
+      "word": "if",
+      "start": 159.89,
+      "end": 160.09,
+      "probability": 0.934
+    },
+    {
+      "word": "there's",
+      "start": 160.09,
+      "end": 160.23,
+      "probability": 0.987
+    },
+    {
+      "word": "a",
+      "start": 160.23,
+      "end": 160.31,
+      "probability": 0.97
+    },
+    {
+      "word": "so",
+      "start": 160.31,
+      "end": 160.63,
+      "probability": 0.24
+    },
+    {
+      "word": "it'll",
+      "start": 160.63,
+      "end": 160.77,
+      "probability": 0.857
+    },
+    {
+      "word": "be",
+      "start": 160.77,
+      "end": 160.91,
+      "probability": 1.0
+    },
+    {
+      "word": "a",
+      "start": 160.91,
+      "end": 160.95,
+      "probability": 0.998
+    },
+    {
+      "word": "choice",
+      "start": 160.95,
+      "end": 161.19,
+      "probability": 0.999
+    },
+    {
+      "word": "from",
+      "start": 161.19,
+      "end": 161.35,
+      "probability": 0.982
+    },
+    {
+      "word": "the",
+      "start": 161.35,
+      "end": 161.47,
+      "probability": 0.943
+    },
+    {
+      "word": "menu",
+      "start": 161.47,
+      "end": 161.67,
+      "probability": 0.987
+    },
+    {
+      "word": "but",
+      "start": 161.67,
+      "end": 161.93,
+      "probability": 0.851
+    },
+    {
+      "word": "yeah",
+      "start": 161.93,
+      "end": 162.85,
+      "probability": 0.87
+    },
+    {
+      "word": "exactly",
+      "start": 162.85,
+      "end": 163.17,
+      "probability": 0.98
+    },
+    {
+      "word": "the",
+      "start": 163.17,
+      "end": 164.95,
+      "probability": 0.969
+    },
+    {
+      "word": "progress",
+      "start": 164.95,
+      "end": 165.27,
+      "probability": 0.926
+    },
+    {
+      "word": "report",
+      "start": 165.27,
+      "end": 165.63,
+      "probability": 0.915
+    },
+    {
+      "word": "is",
+      "start": 165.63,
+      "end": 165.93,
+      "probability": 0.987
+    },
+    {
+      "word": "June",
+      "start": 165.93,
+      "end": 166.85,
+      "probability": 0.627
+    },
+    {
+      "word": "23rd",
+      "start": 166.85,
+      "end": 168.87,
+      "probability": 0.97
+    },
+    {
+      "word": "Mr.",
+      "start": 177.9,
+      "end": 178.5,
+      "probability": 0.325
+    },
+    {
+      "word": "Quilter",
+      "start": 178.76,
+      "end": 178.98,
+      "probability": 0.959
+    },
+    {
+      "word": "is",
+      "start": 178.98,
+      "end": 179.2,
+      "probability": 0.984
+    },
+    {
+      "word": "the",
+      "start": 179.2,
+      "end": 179.34,
+      "probability": 0.994
+    },
+    {
+      "word": "apostle",
+      "start": 179.34,
+      "end": 179.66,
+      "probability": 0.802
+    },
+    {
+      "word": "of",
+      "start": 179.66,
+      "end": 180.08,
+      "probability": 0.994
+    },
+    {
+      "word": "the",
+      "start": 180.08,
+      "end": 180.18,
+      "probability": 0.989
+    },
+    {
+      "word": "middle",
+      "start": 180.18,
+      "end": 180.38,
+      "probability": 0.853
+    },
+    {
+      "word": "classes,",
+      "start": 180.38,
+      "end": 180.72,
+      "probability": 0.879
+    },
+    {
+      "word": "and",
+      "start": 181.18,
+      "end": 181.24,
+      "probability": 0.988
+    },
+    {
+      "word": "we",
+      "start": 181.24,
+      "end": 181.42,
+      "probability": 0.995
+    },
+    {
+      "word": "are",
+      "start": 181.42,
+      "end": 181.5,
+      "probability": 0.89
+    },
+    {
+      "word": "glad",
+      "start": 181.5,
+      "end": 181.74,
+      "probability": 0.997
+    },
+    {
+      "word": "to",
+      "start": 181.74,
+      "end": 182.0,
+      "probability": 0.993
+    },
+    {
+      "word": "welcome",
+      "start": 182.0,
+      "end": 182.26,
+      "probability": 0.997
+    },
+    {
+      "word": "his",
+      "start": 182.26,
+      "end": 182.58,
+      "probability": 0.951
+    },
+    {
+      "word": "gospel.",
+      "start": 182.58,
+      "end": 182.9,
+      "probability": 0.691
+    },
+    {
+      "word": "Nor",
+      "start": 184.52,
+      "end": 185.1,
+      "probability": 0.862
+    },
+    {
+      "word": "is",
+      "start": 185.1,
+      "end": 185.34,
+      "probability": 0.993
+    },
+    {
+      "word": "Mr.",
+      "start": 185.34,
+      "end": 185.7,
+      "probability": 0.994
+    },
+    {
+      "word": "Quilter's",
+      "start": 185.8,
+      "end": 186.2,
+      "probability": 0.993
+    },
+    {
+      "word": "manner",
+      "start": 186.2,
+      "end": 186.4,
+      "probability": 0.936
+    },
+    {
+      "word": "less",
+      "start": 186.4,
+      "end": 186.86,
+      "probability": 0.993
+    },
+    {
+      "word": "interesting",
+      "start": 186.86,
+      "end": 187.16,
+      "probability": 0.992
+    },
+    {
+      "word": "than",
+      "start": 187.16,
+      "end": 187.82,
+      "probability": 0.991
+    },
+    {
+      "word": "his",
+      "start": 187.82,
+      "end": 188.08,
+      "probability": 0.989
+    },
+    {
+      "word": "matter.",
+      "start": 188.08,
+      "end": 188.52,
+      "probability": 0.765
+    },
+    {
+      "word": "He",
+      "start": 189.94,
+      "end": 190.54,
+      "probability": 0.975
+    },
+    {
+      "word": "tells",
+      "start": 190.54,
+      "end": 190.78,
+      "probability": 0.993
+    },
+    {
+      "word": "us",
+      "start": 190.78,
+      "end": 191.04,
+      "probability": 0.996
+    },
+    {
+      "word": "that",
+      "start": 191.04,
+      "end": 191.4,
+      "probability": 0.991
+    },
+    {
+      "word": "at",
+      "start": 191.4,
+      "end": 191.64,
+      "probability": 0.846
+    },
+    {
+      "word": "this",
+      "start": 191.64,
+      "end": 191.84,
+      "probability": 0.982
+    },
+    {
+      "word": "festive",
+      "start": 191.84,
+      "end": 192.14,
+      "probability": 0.996
+    },
+    {
+      "word": "season",
+      "start": 192.14,
+      "end": 192.74,
+      "probability": 0.995
+    },
+    {
+      "word": "of",
+      "start": 192.74,
+      "end": 193.06,
+      "probability": 0.997
+    },
+    {
+      "word": "the",
+      "start": 193.06,
+      "end": 193.22,
+      "probability": 0.996
+    },
+    {
+      "word": "year,",
+      "start": 193.22,
+      "end": 193.46,
+      "probability": 0.966
+    },
+    {
+      "word": "with",
+      "start": 194.12,
+      "end": 194.24,
+      "probability": 0.986
+    },
+    {
+      "word": "Christmas",
+      "start": 194.24,
+      "end": 194.6,
+      "probability": 0.864
+    },
+    {
+      "word": "and",
+      "start": 194.6,
+      "end": 195.02,
+      "probability": 0.949
+    },
+    {
+      "word": "rose",
+      "start": 195.02,
+      "end": 195.22,
+      "probability": 0.504
+    },
+    {
+      "word": "beef",
+      "start": 195.22,
+      "end": 195.62,
+      "probability": 0.762
+    },
+    {
+      "word": "looming",
+      "start": 195.62,
+      "end": 195.94,
+      "probability": 0.868
+    },
+    {
+      "word": "blooming",
+      "start": 195.94,
+      "end": 196.12,
+      "probability": 0.541
+    },
+    {
+      "word": "before",
+      "start": 196.12,
+      "end": 196.42,
+      "probability": 0.982
+    },
+    {
+      "word": "us,",
+      "start": 196.42,
+      "end": 196.76,
+      "probability": 0.998
+    },
+    {
+      "word": "similes",
+      "start": 197.38,
+      "end": 198.0,
+      "probability": 0.869
+    },
+    {
+      "word": "drawn",
+      "start": 198.0,
+      "end": 198.36,
+      "probability": 0.995
+    },
+    {
+      "word": "from",
+      "start": 198.36,
+      "end": 198.64,
+      "probability": 0.995
+    },
+    {
+      "word": "eating",
+      "start": 198.64,
+      "end": 198.94,
+      "probability": 0.972
+    },
+    {
+      "word": "and",
+      "start": 198.94,
+      "end": 199.28,
+      "probability": 0.868
+    },
+    {
+      "word": "its",
+      "start": 199.28,
+      "end": 199.44,
+      "probability": 0.989
+    },
+    {
+      "word": "results",
+      "start": 199.44,
+      "end": 199.76,
+      "probability": 0.992
+    },
+    {
+      "word": "occur",
+      "start": 199.76,
+      "end": 200.24,
+      "probability": 0.991
+    },
+    {
+      "word": "most",
+      "start": 200.24,
+      "end": 200.64,
+      "probability": 0.979
+    },
+    {
+      "word": "readily",
+      "start": 200.64,
+      "end": 200.96,
+      "probability": 0.998
+    },
+    {
+      "word": "to",
+      "start": 200.96,
+      "end": 201.34,
+      "probability": 0.997
+    },
+    {
+      "word": "the",
+      "start": 201.34,
+      "end": 201.46,
+      "probability": 0.988
+    },
+    {
+      "word": "mind.",
+      "start": 201.46,
+      "end": 201.72,
+      "probability": 0.777
+    },
+    {
+      "word": "He",
+      "start": 203.54,
+      "end": 203.76,
+      "probability": 0.985
+    },
+    {
+      "word": "has",
+      "start": 203.76,
+      "end": 203.94,
+      "probability": 0.995
+    },
+    {
+      "word": "grieved",
+      "start": 203.94,
+      "end": 204.22,
+      "probability": 0.699
+    },
+    {
+      "word": "doubts",
+      "start": 204.22,
+      "end": 204.58,
+      "probability": 0.907
+    },
+    {
+      "word": "whether",
+      "start": 204.58,
+      "end": 205.02,
+      "probability": 0.984
+    },
+    {
+      "word": "Sir",
+      "start": 205.02,
+      "end": 205.42,
+      "probability": 0.856
+    },
+    {
+      "word": "Frederick",
+      "start": 205.42,
+      "end": 205.72,
+      "probability": 0.878
+    },
+    {
+      "word": "Layton's",
+      "start": 205.72,
+      "end": 206.32,
+      "probability": 0.898
+    },
+    {
+      "word": "work",
+      "start": 206.32,
+      "end": 206.54,
+      "probability": 0.999
+    },
+    {
+      "word": "is",
+      "start": 206.54,
+      "end": 206.8,
+      "probability": 0.998
+    },
+    {
+      "word": "really",
+      "start": 206.8,
+      "end": 207.2,
+      "probability": 0.937
+    },
+    {
+      "word": "Greek",
+      "start": 207.2,
+      "end": 207.62,
+      "probability": 0.961
+    },
+    {
+      "word": "after",
+      "start": 207.62,
+      "end": 208.16,
+      "probability": 0.844
+    },
+    {
+      "word": "all,",
+      "start": 208.16,
+      "end": 208.5,
+      "probability": 0.967
+    },
+    {
+      "word": "and",
+      "start": 209.26,
+      "end": 209.3,
+      "probability": 0.997
+    },
+    {
+      "word": "can",
+      "start": 209.3,
+      "end": 209.5,
+      "probability": 0.999
+    },
+    {
+      "word": "discover",
+      "start": 209.5,
+      "end": 209.84,
+      "probability": 0.996
+    },
+    {
+      "word": "in",
+      "start": 209.84,
+      "end": 210.2,
+      "probability": 0.992
+    },
+    {
+      "word": "it",
+      "start": 210.2,
+      "end": 210.3,
+      "probability": 0.997
+    },
+    {
+      "word": "but",
+      "start": 210.3,
+      "end": 210.54,
+      "probability": 0.959
+    },
+    {
+      "word": "little",
+      "start": 210.54,
+      "end": 210.8,
+      "probability": 0.979
+    },
+    {
+      "word": "of",
+      "start": 210.8,
+      "end": 211.22,
+      "probability": 0.994
+    },
+    {
+      "word": "rocky",
+      "start": 211.22,
+      "end": 211.62,
+      "probability": 0.811
+    },
+    {
+      "word": "Ithaca.",
+      "start": 211.62,
+      "end": 212.32,
+      "probability": 0.863
+    },
+    {
+      "word": "Lynille's",
+      "start": 214.14,
+      "end": 214.82,
+      "probability": 0.593
+    },
+    {
+      "word": "pictures",
+      "start": 214.82,
+      "end": 215.0,
+      "probability": 0.963
+    },
+    {
+      "word": "are",
+      "start": 215.0,
+      "end": 215.62,
+      "probability": 0.996
+    },
+    {
+      "word": "a",
+      "start": 215.62,
+      "end": 215.8,
+      "probability": 0.725
+    },
+    {
+      "word": "sort",
+      "start": 215.8,
+      "end": 216.0,
+      "probability": 0.994
+    },
+    {
+      "word": "of",
+      "start": 216.0,
+      "end": 216.18,
+      "probability": 0.997
+    },
+    {
+      "word": "up",
+      "start": 216.18,
+      "end": 216.76,
+      "probability": 0.557
+    },
+    {
+      "word": "guards",
+      "start": 216.76,
+      "end": 217.04,
+      "probability": 0.394
+    },
+    {
+      "word": "and",
+      "start": 217.04,
+      "end": 217.38,
+      "probability": 0.884
+    },
+    {
+      "word": "atom",
+      "start": 217.38,
+      "end": 217.6,
+      "probability": 0.682
+    },
+    {
+      "word": "paintings,",
+      "start": 217.6,
+      "end": 218.3,
+      "probability": 0.958
+    },
+    {
+      "word": "and",
+      "start": 219.02,
+      "end": 219.22,
+      "probability": 0.999
+    },
+    {
+      "word": "Mason's",
+      "start": 219.22,
+      "end": 219.74,
+      "probability": 0.871
+    },
+    {
+      "word": "exquisite",
+      "start": 219.74,
+      "end": 220.14,
+      "probability": 0.999
+    },
+    {
+      "word": "with",
+      "start": 220.14,
+      "end": 220.24,
+      "probability": 0.416
+    },
+    {
+      "word": "it",
+      "start": 220.24,
+      "end": 220.38,
+      "probability": 0.119
+    },
+    {
+      "word": "all",
+      "start": 220.38,
+      "end": 220.76,
+      "probability": 0.314
+    },
+    {
+      "word": "as",
+      "start": 220.76,
+      "end": 220.98,
+      "probability": 0.466
+    },
+    {
+      "word": "international",
+      "start": 220.98,
+      "end": 222.04,
+      "probability": 0.207
+    },
+    {
+      "word": "as",
+      "start": 222.04,
+      "end": 222.38,
+      "probability": 0.716
+    },
+    {
+      "word": "a",
+      "start": 222.38,
+      "end": 222.52,
+      "probability": 0.943
+    },
+    {
+      "word": "jingo",
+      "start": 222.52,
+      "end": 222.9,
+      "probability": 0.633
+    },
+    {
+      "word": "poem.",
+      "start": 222.9,
+      "end": 223.22,
+      "probability": 0.992
+    },
+    {
+      "word": "Mr.",
+      "start": 224.84,
+      "end": 225.4,
+      "probability": 0.449
+    },
+    {
+      "word": "Burkett",
+      "start": 225.56,
+      "end": 225.76,
+      "probability": 0.545
+    },
+    {
+      "word": "fosters",
+      "start": 225.76,
+      "end": 226.24,
+      "probability": 0.808
+    },
+    {
+      "word": "landscapes,",
+      "start": 226.24,
+      "end": 226.6,
+      "probability": 0.849
+    },
+    {
+      "word": "smile",
+      "start": 227.24,
+      "end": 227.58,
+      "probability": 0.694
+    },
+    {
+      "word": "at",
+      "start": 227.58,
+      "end": 227.9,
+      "probability": 0.976
+    },
+    {
+      "word": "one,",
+      "start": 227.9,
+      "end": 228.14,
+      "probability": 0.992
+    },
+    {
+      "word": "much",
+      "start": 228.44,
+      "end": 228.52,
+      "probability": 0.984
+    },
+    {
+      "word": "in",
+      "start": 228.52,
+      "end": 228.72,
+      "probability": 0.991
+    },
+    {
+      "word": "the",
+      "start": 228.72,
+      "end": 228.84,
+      "probability": 0.992
+    },
+    {
+      "word": "same",
+      "start": 228.84,
+      "end": 229.06,
+      "probability": 0.997
+    },
+    {
+      "word": "way",
+      "start": 229.06,
+      "end": 229.34,
+      "probability": 0.992
+    },
+    {
+      "word": "that",
+      "start": 229.34,
+      "end": 229.54,
+      "probability": 0.943
+    },
+    {
+      "word": "Mr.",
+      "start": 229.54,
+      "end": 229.86,
+      "probability": 0.992
+    },
+    {
+      "word": "Carkerer",
+      "start": 230.1,
+      "end": 230.52,
+      "probability": 0.639
+    },
+    {
+      "word": "used",
+      "start": 230.52,
+      "end": 230.9,
+      "probability": 0.983
+    },
+    {
+      "word": "to",
+      "start": 230.9,
+      "end": 231.12,
+      "probability": 0.997
+    },
+    {
+      "word": "flash",
+      "start": 231.12,
+      "end": 231.34,
+      "probability": 0.983
+    },
+    {
+      "word": "his",
+      "start": 231.34,
+      "end": 231.62,
+      "probability": 0.994
+    },
+    {
+      "word": "teeth.",
+      "start": 231.62,
+      "end": 231.96,
+      "probability": 0.999
+    },
+    {
+      "word": "And",
+      "start": 233.3,
+      "end": 233.56,
+      "probability": 0.785
+    },
+    {
+      "word": "Mr.",
+      "start": 233.56,
+      "end": 233.72,
+      "probability": 0.988
+    },
+    {
+      "word": "John",
+      "start": 234.08,
+      "end": 234.08,
+      "probability": 0.918
+    },
+    {
+      "word": "Collier",
+      "start": 234.08,
+      "end": 234.56,
+      "probability": 0.895
+    },
+    {
+      "word": "gives",
+      "start": 234.56,
+      "end": 235.14,
+      "probability": 0.972
+    },
+    {
+      "word": "his",
+      "start": 235.14,
+      "end": 235.42,
+      "probability": 0.979
+    },
+    {
+      "word": "sitter",
+      "start": 235.42,
+      "end": 235.76,
+      "probability": 0.959
+    },
+    {
+      "word": "a",
+      "start": 235.76,
+      "end": 236.0,
+      "probability": 0.997
+    },
+    {
+      "word": "cheerful",
+      "start": 236.0,
+      "end": 236.42,
+      "probability": 0.941
+    },
+    {
+      "word": "slap",
+      "start": 236.42,
+      "end": 237.0,
+      "probability": 0.975
+    },
+    {
+      "word": "on",
+      "start": 237.0,
+      "end": 237.28,
+      "probability": 0.875
+    },
+    {
+      "word": "the",
+      "start": 237.28,
+      "end": 237.42,
+      "probability": 0.996
+    },
+    {
+      "word": "back,",
+      "start": 237.42,
+      "end": 237.72,
+      "probability": 0.999
+    },
+    {
+      "word": "before",
+      "start": 238.26,
+      "end": 238.4,
+      "probability": 0.998
+    },
+    {
+      "word": "he",
+      "start": 238.4,
+      "end": 238.66,
+      "probability": 0.997
+    },
+    {
+      "word": "says,",
+      "start": 238.66,
+      "end": 238.84,
+      "probability": 0.875
+    },
+    {
+      "word": "like",
+      "start": 239.18,
+      "end": 239.32,
+      "probability": 0.948
+    },
+    {
+      "word": "a",
+      "start": 239.32,
+      "end": 239.48,
+      "probability": 0.981
+    },
+    {
+      "word": "shampoo",
+      "start": 239.48,
+      "end": 240.04,
+      "probability": 0.978
+    },
+    {
+      "word": "or",
+      "start": 240.04,
+      "end": 240.3,
+      "probability": 0.529
+    },
+    {
+      "word": "a",
+      "start": 240.3,
+      "end": 240.48,
+      "probability": 0.619
+    },
+    {
+      "word": "Turkish",
+      "start": 240.48,
+      "end": 240.8,
+      "probability": 0.883
+    },
+    {
+      "word": "bath.",
+      "start": 240.8,
+      "end": 241.14,
+      "probability": 0.991
+    },
+    {
+      "word": "Next",
+      "start": 241.92,
+      "end": 242.12,
+      "probability": 0.775
+    },
+    {
+      "word": "man,",
+      "start": 242.12,
+      "end": 242.4,
+      "probability": 0.329
+    },
+    {
+      "word": "it",
+      "start": 243.06,
+      "end": 244.44,
+      "probability": 0.886
+    },
+    {
+      "word": "is",
+      "start": 244.44,
+      "end": 244.56,
+      "probability": 0.988
+    },
+    {
+      "word": "obviously",
+      "start": 244.56,
+      "end": 245.18,
+      "probability": 0.983
+    },
+    {
+      "word": "unnecessary",
+      "start": 245.18,
+      "end": 245.5,
+      "probability": 0.984
+    },
+    {
+      "word": "for",
+      "start": 245.5,
+      "end": 246.36,
+      "probability": 0.976
+    },
+    {
+      "word": "us",
+      "start": 246.36,
+      "end": 246.52,
+      "probability": 0.998
+    },
+    {
+      "word": "to",
+      "start": 246.52,
+      "end": 246.68,
+      "probability": 0.998
+    },
+    {
+      "word": "point",
+      "start": 246.68,
+      "end": 246.94,
+      "probability": 0.997
+    },
+    {
+      "word": "out",
+      "start": 246.94,
+      "end": 247.18,
+      "probability": 0.997
+    },
+    {
+      "word": "how",
+      "start": 247.18,
+      "end": 247.44,
+      "probability": 0.991
+    },
+    {
+      "word": "luminous",
+      "start": 247.44,
+      "end": 248.12,
+      "probability": 0.985
+    },
+    {
+      "word": "these",
+      "start": 248.12,
+      "end": 248.34,
+      "probability": 0.995
+    },
+    {
+      "word": "criticisms",
+      "start": 248.34,
+      "end": 248.78,
+      "probability": 0.982
+    },
+    {
+      "word": "criticisms",
+      "start": 248.78,
+      "end": 249.14,
+      "probability": 0.439
+    },
+    {
+      "word": "are,",
+      "start": 249.14,
+      "end": 249.58,
+      "probability": 0.988
+    },
+    {
+      "word": "how",
+      "start": 250.02,
+      "end": 250.34,
+      "probability": 0.893
+    },
+    {
+      "word": "delicate",
+      "start": 250.34,
+      "end": 250.96,
+      "probability": 0.996
+    },
+    {
+      "word": "in",
+      "start": 250.96,
+      "end": 251.4,
+      "probability": 0.849
+    },
+    {
+      "word": "expression.",
+      "start": 251.4,
+      "end": 251.88,
+      "probability": 0.988
+    },
+    {
+      "word": "Under",
+      "start": 253.76,
+      "end": 254.14,
+      "probability": 0.82
+    },
+    {
+      "word": "general",
+      "start": 254.14,
+      "end": 254.54,
+      "probability": 0.965
+    },
+    {
+      "word": "principles",
+      "start": 254.54,
+      "end": 254.94,
+      "probability": 0.993
+    },
+    {
+      "word": "of",
+      "start": 254.94,
+      "end": 255.4,
+      "probability": 0.998
+    },
+    {
+      "word": "art,",
+      "start": 255.4,
+      "end": 255.6,
+      "probability": 0.977
+    },
+    {
+      "word": "Mr.",
+      "start": 255.78,
+      "end": 255.96,
+      "probability": 0.978
+    },
+    {
+      "word": "Quilter",
+      "start": 256.22,
+      "end": 256.44,
+      "probability": 0.953
+    },
+    {
+      "word": "writes",
+      "start": 256.44,
+      "end": 256.92,
+      "probability": 0.939
+    },
+    {
+      "word": "with",
+      "start": 256.92,
+      "end": 257.18,
+      "probability": 0.996
+    },
+    {
+      "word": "equal",
+      "start": 257.18,
+      "end": 257.56,
+      "probability": 0.949
+    },
+    {
+      "word": "lucidity.",
+      "start": 257.56,
+      "end": 258.3,
+      "probability": 0.975
+    },
+    {
+      "word": "Painting",
+      "start": 259.98,
+      "end": 260.58,
+      "probability": 0.34
+    },
+    {
+      "word": "he",
+      "start": 260.58,
+      "end": 260.98,
+      "probability": 0.092
+    },
+    {
+      "word": "tells",
+      "start": 260.98,
+      "end": 261.2,
+      "probability": 0.996
+    },
+    {
+      "word": "us",
+      "start": 261.2,
+      "end": 261.44,
+      "probability": 0.988
+    },
+    {
+      "word": "is",
+      "start": 261.44,
+      "end": 261.76,
+      "probability": 0.986
+    },
+    {
+      "word": "of",
+      "start": 261.76,
+      "end": 262.52,
+      "probability": 0.777
+    },
+    {
+      "word": "a",
+      "start": 262.52,
+      "end": 262.64,
+      "probability": 0.994
+    },
+    {
+      "word": "different",
+      "start": 262.64,
+      "end": 262.82,
+      "probability": 0.996
+    },
+    {
+      "word": "quality",
+      "start": 262.82,
+      "end": 263.22,
+      "probability": 0.995
+    },
+    {
+      "word": "to",
+      "start": 263.22,
+      "end": 263.68,
+      "probability": 0.998
+    },
+    {
+      "word": "mathematics,",
+      "start": 263.68,
+      "end": 263.9,
+      "probability": 0.989
+    },
+    {
+      "word": "and",
+      "start": 265.16,
+      "end": 265.24,
+      "probability": 0.998
+    },
+    {
+      "word": "finish",
+      "start": 265.24,
+      "end": 265.56,
+      "probability": 0.759
+    },
+    {
+      "word": "in",
+      "start": 265.56,
+      "end": 265.98,
+      "probability": 0.994
+    },
+    {
+      "word": "art",
+      "start": 265.98,
+      "end": 266.32,
+      "probability": 0.995
+    },
+    {
+      "word": "is",
+      "start": 266.32,
+      "end": 266.68,
+      "probability": 0.982
+    },
+    {
+      "word": "adding",
+      "start": 266.68,
+      "end": 267.54,
+      "probability": 0.642
+    },
+    {
+      "word": "more",
+      "start": 267.54,
+      "end": 267.98,
+      "probability": 0.998
+    },
+    {
+      "word": "fact.",
+      "start": 267.98,
+      "end": 268.38,
+      "probability": 0.408
+    },
+    {
+      "word": "As",
+      "start": 270.08,
+      "end": 270.48,
+      "probability": 0.972
+    },
+    {
+      "word": "for",
+      "start": 270.48,
+      "end": 270.66,
+      "probability": 0.997
+    },
+    {
+      "word": "etchings,",
+      "start": 270.66,
+      "end": 271.08,
+      "probability": 0.962
+    },
+    {
+      "word": "there",
+      "start": 271.5,
+      "end": 271.54,
+      "probability": 0.836
+    },
+    {
+      "word": "are",
+      "start": 271.54,
+      "end": 271.72,
+      "probability": 0.913
+    },
+    {
+      "word": "two",
+      "start": 271.72,
+      "end": 272.0,
+      "probability": 0.972
+    },
+    {
+      "word": "kinds,",
+      "start": 272.0,
+      "end": 272.32,
+      "probability": 0.981
+    },
+    {
+      "word": "British",
+      "start": 272.92,
+      "end": 273.18,
+      "probability": 0.971
+    },
+    {
+      "word": "and",
+      "start": 273.18,
+      "end": 273.88,
+      "probability": 0.978
+    },
+    {
+      "word": "foreign.",
+      "start": 273.88,
+      "end": 274.12,
+      "probability": 0.909
+    },
+    {
+      "word": "He",
+      "start": 275.6,
+      "end": 276.32,
+      "probability": 0.29
+    },
+    {
+      "word": "laments",
+      "start": 276.32,
+      "end": 276.64,
+      "probability": 0.735
+    },
+    {
+      "word": "most",
+      "start": 276.64,
+      "end": 277.22,
+      "probability": 0.959
+    },
+    {
+      "word": "bitterly,",
+      "start": 277.18,
+      "end": 277.68,
+      "probability": 0.995
+    },
+    {
+      "word": "bitterly.",
+      "start": 277.22,
+      "end": 277.58,
+      "probability": 0.952
+    },
+    {
+      "word": "the",
+      "start": 277.9,
+      "end": 278.0,
+      "probability": 0.981
+    },
+    {
+      "word": "divorce",
+      "start": 278.0,
+      "end": 278.3,
+      "probability": 0.985
+    },
+    {
+      "word": "that",
+      "start": 278.3,
+      "end": 278.6,
+      "probability": 0.969
+    },
+    {
+      "word": "has",
+      "start": 278.6,
+      "end": 278.8,
+      "probability": 0.959
+    },
+    {
+      "word": "been",
+      "start": 278.8,
+      "end": 279.02,
+      "probability": 0.994
+    },
+    {
+      "word": "made",
+      "start": 279.02,
+      "end": 279.28,
+      "probability": 0.998
+    },
+    {
+      "word": "between",
+      "start": 279.28,
+      "end": 279.7,
+      "probability": 0.994
+    },
+    {
+      "word": "decorative",
+      "start": 279.7,
+      "end": 280.04,
+      "probability": 0.825
+    },
+    {
+      "word": "art",
+      "start": 280.04,
+      "end": 280.62,
+      "probability": 0.99
+    },
+    {
+      "word": "and",
+      "start": 280.62,
+      "end": 281.14,
+      "probability": 0.965
+    },
+    {
+      "word": "what",
+      "start": 281.14,
+      "end": 282.02,
+      "probability": 0.859
+    },
+    {
+      "word": "we",
+      "start": 282.02,
+      "end": 282.2,
+      "probability": 0.996
+    },
+    {
+      "word": "usually",
+      "start": 282.2,
+      "end": 282.52,
+      "probability": 0.986
+    },
+    {
+      "word": "call",
+      "start": 282.52,
+      "end": 282.92,
+      "probability": 0.988
+    },
+    {
+      "word": "pictures,",
+      "start": 282.92,
+      "end": 283.38,
+      "probability": 0.91
+    },
+    {
+      "word": "makes",
+      "start": 284.16,
+      "end": 284.62,
+      "probability": 0.986
+    },
+    {
+      "word": "a",
+      "start": 284.62,
+      "end": 284.82,
+      "probability": 0.583
+    },
+    {
+      "word": "customary",
+      "start": 284.82,
+      "end": 285.2,
+      "probability": 0.967
+    },
+    {
+      "word": "appeal",
+      "start": 285.2,
+      "end": 285.88,
+      "probability": 0.999
+    },
+    {
+      "word": "to",
+      "start": 285.88,
+      "end": 286.24,
+      "probability": 0.996
+    },
+    {
+      "word": "the",
+      "start": 286.24,
+      "end": 286.34,
+      "probability": 0.97
+    },
+    {
+      "word": "last",
+      "start": 286.34,
+      "end": 286.56,
+      "probability": 0.931
+    },
+    {
+      "word": "judgment",
+      "start": 286.56,
+      "end": 286.9,
+      "probability": 0.833
+    },
+    {
+      "word": "and",
+      "start": 286.9,
+      "end": 287.36,
+      "probability": 0.875
+    },
+    {
+      "word": "reminds",
+      "start": 287.36,
+      "end": 287.66,
+      "probability": 0.995
+    },
+    {
+      "word": "us",
+      "start": 287.66,
+      "end": 288.08,
+      "probability": 0.994
+    },
+    {
+      "word": "that",
+      "start": 288.08,
+      "end": 288.4,
+      "probability": 0.984
+    },
+    {
+      "word": "in",
+      "start": 288.4,
+      "end": 288.6,
+      "probability": 0.908
+    },
+    {
+      "word": "the",
+      "start": 288.6,
+      "end": 288.76,
+      "probability": 0.979
+    },
+    {
+      "word": "great",
+      "start": 288.76,
+      "end": 288.94,
+      "probability": 0.93
+    },
+    {
+      "word": "days",
+      "start": 288.94,
+      "end": 289.4,
+      "probability": 0.989
+    },
+    {
+      "word": "of",
+      "start": 289.4,
+      "end": 289.66,
+      "probability": 0.998
+    },
+    {
+      "word": "art",
+      "start": 289.66,
+      "end": 289.98,
+      "probability": 0.98
+    },
+    {
+      "word": "Michelangelo",
+      "start": 289.98,
+      "end": 290.86,
+      "probability": 0.898
+    },
+    {
+      "word": "was",
+      "start": 290.86,
+      "end": 291.34,
+      "probability": 0.985
+    },
+    {
+      "word": "the",
+      "start": 291.34,
+      "end": 291.64,
+      "probability": 0.991
+    },
+    {
+      "word": "furnishing",
+      "start": 291.64,
+      "end": 292.36,
+      "probability": 0.804
+    },
+    {
+      "word": "upholsterer.",
+      "start": 292.36,
+      "end": 293.24,
+      "probability": 0.814
+    },
+    {
+      "word": "You",
+      "start": 294.06,
+      "end": 294.66,
+      "probability": 0.164
+    },
+    {
+      "word": "open",
+      "start": 294.66,
+      "end": 295.02,
+      "probability": 0.782
+    },
+    {
+      "word": "the",
+      "start": 295.02,
+      "end": 295.32,
+      "probability": 0.993
+    },
+    {
+      "word": "window,",
+      "start": 295.32,
+      "end": 295.56,
+      "probability": 0.997
+    },
+    {
+      "word": "you",
+      "start": 296.08,
+      "end": 296.24,
+      "probability": 0.969
+    },
+    {
+      "word": "read",
+      "start": 296.24,
+      "end": 296.36,
+      "probability": 0.956
+    },
+    {
+      "word": "through",
+      "start": 296.36,
+      "end": 296.58,
+      "probability": 0.991
+    },
+    {
+      "word": "it,",
+      "start": 296.58,
+      "end": 296.8,
+      "probability": 0.988
+    },
+    {
+      "word": "you",
+      "start": 296.88,
+      "end": 296.94,
+      "probability": 0.968
+    },
+    {
+      "word": "might",
+      "start": 296.94,
+      "end": 297.08,
+      "probability": 0.984
+    },
+    {
+      "word": "click",
+      "start": 297.08,
+      "end": 297.42,
+      "probability": 0.733
+    },
+    {
+      "word": "on,",
+      "start": 297.42,
+      "end": 297.6,
+      "probability": 0.283
+    },
+    {
+      "word": "you",
+      "start": 297.62,
+      "end": 297.76,
+      "probability": 0.869
+    },
+    {
+      "word": "know,",
+      "start": 297.76,
+      "end": 297.88,
+      "probability": 0.994
+    },
+    {
+      "word": "close",
+      "start": 298.08,
+      "end": 298.1,
+      "probability": 0.905
+    },
+    {
+      "word": "it",
+      "start": 298.1,
+      "end": 298.28,
+      "probability": 0.985
+    },
+    {
+      "word": "against",
+      "start": 298.28,
+      "end": 298.42,
+      "probability": 0.657
+    },
+    {
+      "word": "straightaway.",
+      "start": 298.42,
+      "end": 298.88,
+      "probability": 0.451
+    },
+    {
+      "word": "I",
+      "start": 300.02,
+      "end": 300.52,
+      "probability": 0.823
+    },
+    {
+      "word": "mean",
+      "start": 300.52,
+      "end": 300.66,
+      "probability": 0.997
+    },
+    {
+      "word": "if",
+      "start": 300.66,
+      "end": 300.84,
+      "probability": 0.789
+    },
+    {
+      "word": "you",
+      "start": 300.84,
+      "end": 300.98,
+      "probability": 0.998
+    },
+    {
+      "word": "already",
+      "start": 300.98,
+      "end": 301.3,
+      "probability": 0.938
+    },
+    {
+      "word": "started",
+      "start": 301.3,
+      "end": 301.62,
+      "probability": 0.988
+    },
+    {
+      "word": "on",
+      "start": 301.62,
+      "end": 301.96,
+      "probability": 0.929
+    },
+    {
+      "word": "doing",
+      "start": 301.96,
+      "end": 302.86,
+      "probability": 0.878
+    },
+    {
+      "word": "stuff",
+      "start": 302.86,
+      "end": 303.24,
+      "probability": 0.961
+    },
+    {
+      "word": "I",
+      "start": 303.24,
+      "end": 303.62,
+      "probability": 0.574
+    },
+    {
+      "word": "guess",
+      "start": 303.62,
+      "end": 303.82,
+      "probability": 0.997
+    },
+    {
+      "word": "we",
+      "start": 303.82,
+      "end": 304.68,
+      "probability": 0.958
+    },
+    {
+      "word": "can,",
+      "start": 304.68,
+      "end": 305.0,
+      "probability": 0.949
+    },
+    {
+      "word": "we",
+      "start": 305.44,
+      "end": 306.22,
+      "probability": 0.83
+    },
+    {
+      "word": "don't",
+      "start": 306.22,
+      "end": 306.46,
+      "probability": 0.946
+    },
+    {
+      "word": "know,",
+      "start": 306.46,
+      "end": 306.64,
+      "probability": 0.397
+    },
+    {
+      "word": "we're",
+      "start": 306.66,
+      "end": 306.7,
+      "probability": 0.801
+    },
+    {
+      "word": "not",
+      "start": 306.7,
+      "end": 306.8,
+      "probability": 0.924
+    },
+    {
+      "word": "actually",
+      "start": 306.8,
+      "end": 307.0,
+      "probability": 0.962
+    },
+    {
+      "word": "sure",
+      "start": 307.0,
+      "end": 307.3,
+      "probability": 0.995
+    },
+    {
+      "word": "what",
+      "start": 307.3,
+      "end": 307.58,
+      "probability": 0.981
+    },
+    {
+      "word": "the",
+      "start": 307.58,
+      "end": 307.74,
+      "probability": 0.87
+    },
+    {
+      "word": "user",
+      "start": 307.74,
+      "end": 307.88,
+      "probability": 0.976
+    },
+    {
+      "word": "wants",
+      "start": 307.88,
+      "end": 308.14,
+      "probability": 0.995
+    },
+    {
+      "word": "for",
+      "start": 308.14,
+      "end": 308.36,
+      "probability": 0.588
+    },
+    {
+      "word": "that",
+      "start": 308.36,
+      "end": 308.54,
+      "probability": 0.665
+    },
+    {
+      "word": "but",
+      "start": 308.54,
+      "end": 308.76,
+      "probability": 0.634
+    },
+    {
+      "word": "it's",
+      "start": 308.76,
+      "end": 309.18,
+      "probability": 0.847
+    },
+    {
+      "word": "interesting",
+      "start": 309.18,
+      "end": 309.48,
+      "probability": 0.998
+    },
+    {
+      "word": "so",
+      "start": 309.48,
+      "end": 309.98,
+      "probability": 0.633
+    },
+    {
+      "word": "why",
+      "start": 309.98,
+      "end": 310.14,
+      "probability": 0.971
+    },
+    {
+      "word": "don't",
+      "start": 310.14,
+      "end": 310.28,
+      "probability": 0.72
+    },
+    {
+      "word": "give",
+      "start": 310.28,
+      "end": 310.42,
+      "probability": 0.839
+    },
+    {
+      "word": "it",
+      "start": 310.42,
+      "end": 310.54,
+      "probability": 0.996
+    },
+    {
+      "word": "to",
+      "start": 310.54,
+      "end": 310.72,
+      "probability": 0.622
+    },
+    {
+      "word": "him.",
+      "start": 310.72,
+      "end": 310.96,
+      "probability": 0.989
+    },
+    {
+      "word": "Probably",
+      "start": 311.6,
+      "end": 312.1,
+      "probability": 0.864
+    },
+    {
+      "word": "just",
+      "start": 312.1,
+      "end": 312.32,
+      "probability": 0.948
+    },
+    {
+      "word": "two",
+      "start": 312.32,
+      "end": 312.54,
+      "probability": 0.924
+    },
+    {
+      "word": "or",
+      "start": 312.54,
+      "end": 312.66,
+      "probability": 0.977
+    },
+    {
+      "word": "three",
+      "start": 312.66,
+      "end": 313.26,
+      "probability": 0.939
+    },
+    {
+      "word": "of",
+      "start": 313.26,
+      "end": 313.46,
+      "probability": 0.732
+    },
+    {
+      "word": "whatever",
+      "start": 313.46,
+      "end": 313.84,
+      "probability": 0.984
+    },
+    {
+      "word": "they're",
+      "start": 313.84,
+      "end": 314.28,
+      "probability": 0.594
+    },
+    {
+      "word": "looking",
+      "start": 314.28,
+      "end": 314.64,
+      "probability": 0.995
+    },
+    {
+      "word": "at",
+      "start": 314.64,
+      "end": 314.82,
+      "probability": 0.976
+    },
+    {
+      "word": "like",
+      "start": 314.82,
+      "end": 315.0,
+      "probability": 0.861
+    },
+    {
+      "word": "dialing",
+      "start": 315.0,
+      "end": 315.34,
+      "probability": 0.514
+    },
+    {
+      "word": "next",
+      "start": 315.34,
+      "end": 315.66,
+      "probability": 0.203
+    },
+    {
+      "word": "to",
+      "start": 315.66,
+      "end": 315.84,
+      "probability": 0.503
+    },
+    {
+      "word": "whatever",
+      "start": 315.84,
+      "end": 316.2,
+      "probability": 0.958
+    },
+    {
+      "word": "well",
+      "start": 321.98,
+      "end": 322.52,
+      "probability": 0.081
+    },
+    {
+      "word": "whatever",
+      "start": 322.52,
+      "end": 323.06,
+      "probability": 0.432
+    },
+    {
+      "word": "it",
+      "start": 323.06,
+      "end": 323.16,
+      "probability": 0.921
+    },
+    {
+      "word": "was",
+      "start": 323.16,
+      "end": 323.3,
+      "probability": 0.994
+    },
+    {
+      "word": "last",
+      "start": 323.3,
+      "end": 323.54,
+      "probability": 0.978
+    },
+    {
+      "word": "week",
+      "start": 323.54,
+      "end": 323.8,
+      "probability": 0.996
+    },
+    {
+      "word": "then",
+      "start": 323.8,
+      "end": 324.04,
+      "probability": 0.678
+    },
+    {
+      "word": "yeah",
+      "start": 324.04,
+      "end": 325.9,
+      "probability": 0.676
+    },
+    {
+      "word": "it",
+      "start": 325.9,
+      "end": 326.12,
+      "probability": 0.484
+    },
+    {
+      "word": "changed",
+      "start": 326.12,
+      "end": 326.8,
+      "probability": 0.596
+    },
+    {
+      "word": "the",
+      "start": 326.8,
+      "end": 327.14,
+      "probability": 0.872
+    },
+    {
+      "word": "contents",
+      "start": 327.14,
+      "end": 329.0,
+      "probability": 0.96
+    },
+    {
+      "word": "of",
+      "start": 329.0,
+      "end": 329.28,
+      "probability": 0.979
+    },
+    {
+      "word": "the",
+      "start": 329.28,
+      "end": 329.42,
+      "probability": 0.974
+    },
+    {
+      "word": "same",
+      "start": 329.42,
+      "end": 329.56,
+      "probability": 0.984
+    },
+    {
+      "word": "window",
+      "start": 329.56,
+      "end": 329.82,
+      "probability": 0.99
+    },
+    {
+      "word": "like",
+      "start": 329.82,
+      "end": 330.36,
+      "probability": 0.956
+    },
+    {
+      "word": "from",
+      "start": 330.36,
+      "end": 330.66,
+      "probability": 0.985
+    },
+    {
+      "word": "the",
+      "start": 330.66,
+      "end": 330.84,
+      "probability": 0.504
+    },
+    {
+      "word": "transcription",
+      "start": 330.84,
+      "end": 331.14,
+      "probability": 0.861
+    },
+    {
+      "word": "to",
+      "start": 331.14,
+      "end": 331.44,
+      "probability": 0.885
+    },
+    {
+      "word": "summary",
+      "start": 331.44,
+      "end": 331.64,
+      "probability": 0.941
+    },
+    {
+      "word": "actually",
+      "start": 331.67,
+      "end": 332.71,
+      "probability": 0.145
+    },
+    {
+      "word": "is",
+      "start": 332.71,
+      "end": 333.07,
+      "probability": 0.94
+    },
+    {
+      "word": "the",
+      "start": 333.07,
+      "end": 333.33,
+      "probability": 0.996
+    },
+    {
+      "word": "code",
+      "start": 333.33,
+      "end": 333.87,
+      "probability": 0.99
+    },
+    {
+      "word": "accessible",
+      "start": 333.87,
+      "end": 334.29,
+      "probability": 0.995
+    },
+    {
+      "word": "like",
+      "start": 334.29,
+      "end": 334.77,
+      "probability": 0.913
+    },
+    {
+      "word": "the",
+      "start": 334.77,
+      "end": 334.97,
+      "probability": 0.994
+    },
+    {
+      "word": "the",
+      "start": 334.97,
+      "end": 335.51,
+      "probability": 0.463
+    },
+    {
+      "word": "GUI",
+      "start": 335.51,
+      "end": 335.67,
+      "probability": 0.98
+    },
+    {
+      "word": "stuff",
+      "start": 335.67,
+      "end": 336.17,
+      "probability": 0.985
+    },
+    {
+      "word": "that",
+      "start": 336.17,
+      "end": 336.31,
+      "probability": 0.963
+    },
+    {
+      "word": "you've",
+      "start": 336.31,
+      "end": 336.45,
+      "probability": 0.997
+    },
+    {
+      "word": "done",
+      "start": 336.45,
+      "end": 336.59,
+      "probability": 0.998
+    },
+    {
+      "word": "so",
+      "start": 336.59,
+      "end": 337.39,
+      "probability": 0.737
+    },
+    {
+      "word": "if",
+      "start": 337.39,
+      "end": 337.95,
+      "probability": 0.95
+    },
+    {
+      "word": "there's",
+      "start": 337.95,
+      "end": 338.09,
+      "probability": 0.983
+    },
+    {
+      "word": "a",
+      "start": 338.09,
+      "end": 338.17,
+      "probability": 0.923
+    },
+    {
+      "word": "deal",
+      "start": 338.17,
+      "end": 338.27,
+      "probability": 0.104
+    },
+    {
+      "word": "so",
+      "start": 338.27,
+      "end": 338.53,
+      "probability": 0.86
+    },
+    {
+      "word": "it'll",
+      "start": 338.53,
+      "end": 338.65,
+      "probability": 0.887
+    },
+    {
+      "word": "be",
+      "start": 338.65,
+      "end": 338.75,
+      "probability": 1.0
+    },
+    {
+      "word": "a",
+      "start": 338.75,
+      "end": 338.83,
+      "probability": 0.997
+    },
+    {
+      "word": "choice",
+      "start": 338.83,
+      "end": 339.01,
+      "probability": 0.999
+    },
+    {
+      "word": "from",
+      "start": 339.01,
+      "end": 339.21,
+      "probability": 0.897
+    },
+    {
+      "word": "the",
+      "start": 339.21,
+      "end": 339.33,
+      "probability": 0.966
+    },
+    {
+      "word": "menu",
+      "start": 339.33,
+      "end": 339.55,
+      "probability": 0.977
+    },
+    {
+      "word": "but",
+      "start": 339.55,
+      "end": 339.79,
+      "probability": 0.767
+    },
+    {
+      "word": "yeah",
+      "start": 339.79,
+      "end": 340.69,
+      "probability": 0.78
+    },
+    {
+      "word": "exactly",
+      "start": 340.69,
+      "end": 341.03,
+      "probability": 0.954
+    },
+    {
+      "word": "the",
+      "start": 341.03,
+      "end": 341.79,
+      "probability": 0.958
+    },
+    {
+      "word": "progress",
+      "start": 341.79,
+      "end": 343.13,
+      "probability": 0.98
+    },
+    {
+      "word": "report",
+      "start": 343.13,
+      "end": 343.49,
+      "probability": 0.937
+    },
+    {
+      "word": "is",
+      "start": 343.49,
+      "end": 343.89,
+      "probability": 0.975
+    },
+    {
+      "word": "June",
+      "start": 343.89,
+      "end": 344.71,
+      "probability": 0.633
+    },
+    {
+      "word": "23rd",
+      "start": 344.71,
+      "end": 346.73,
+      "probability": 0.783
+    },
+    {
+      "word": "well",
+      "start": 349.35,
+      "end": 349.87,
+      "probability": 0.189
+    },
+    {
+      "word": "it'll",
+      "start": 349.87,
+      "end": 350.39,
+      "probability": 0.966
+    },
+    {
+      "word": "be",
+      "start": 350.39,
+      "end": 350.53,
+      "probability": 0.999
+    },
+    {
+      "word": "you",
+      "start": 350.53,
+      "end": 350.89,
+      "probability": 0.499
+    },
+    {
+      "word": "know",
+      "start": 350.89,
+      "end": 350.97,
+      "probability": 0.977
+    },
+    {
+      "word": "still",
+      "start": 350.97,
+      "end": 351.13,
+      "probability": 0.877
+    },
+    {
+      "word": "limited",
+      "start": 351.13,
+      "end": 351.53,
+      "probability": 0.928
+    },
+    {
+      "word": "version",
+      "start": 351.53,
+      "end": 352.93,
+      "probability": 0.996
+    },
+    {
+      "word": "of",
+      "start": 352.93,
+      "end": 353.21,
+      "probability": 0.949
+    },
+    {
+      "word": "you",
+      "start": 353.21,
+      "end": 353.33,
+      "probability": 0.893
+    },
+    {
+      "word": "know",
+      "start": 353.33,
+      "end": 353.45,
+      "probability": 0.948
+    },
+    {
+      "word": "the",
+      "start": 353.45,
+      "end": 353.59,
+      "probability": 0.892
+    },
+    {
+      "word": "next",
+      "start": 353.59,
+      "end": 353.75,
+      "probability": 0.993
+    },
+    {
+      "word": "query",
+      "start": 353.75,
+      "end": 354.29,
+      "probability": 0.925
+    }
+  ],
+  "chunking": {
+    "duration_sec": 355.71,
+    "sample_rate": 16000,
+    "target_sec": 60.0,
+    "overlap_sec": 0.5,
+    "num_chunks": 7,
+    "chunks": [
+      {
+        "index": 0,
+        "start": 0.0,
+        "end": 55.47,
+        "cut_abs": null,
+        "quiet_db": -69.17,
+        "reason": "silence"
+      },
+      {
+        "index": 1,
+        "start": 54.47,
+        "end": 114.49,
+        "cut_abs": 54.97,
+        "quiet_db": -69.66,
+        "reason": "silence"
+      },
+      {
+        "index": 2,
+        "start": 113.49,
+        "end": 171.42,
+        "cut_abs": 113.99,
+        "quiet_db": -120.0,
+        "reason": "silence"
+      },
+      {
+        "index": 3,
+        "start": 170.42,
+        "end": 224.44,
+        "cut_abs": 170.92,
+        "quiet_db": -70.05,
+        "reason": "silence"
+      },
+      {
+        "index": 4,
+        "start": 223.44,
+        "end": 277.9,
+        "cut_abs": 223.94,
+        "quiet_db": -69.43,
+        "reason": "silence"
+      },
+      {
+        "index": 5,
+        "start": 276.9,
+        "end": 332.31,
+        "cut_abs": 277.4,
+        "quiet_db": -120.0,
+        "reason": "silence"
+      },
+      {
+        "index": 6,
+        "start": 331.31,
+        "end": 355.71,
+        "cut_abs": 331.81,
+        "quiet_db": null,
+        "reason": "tail"
+      }
+    ]
+  },
+  "timing": {
+    "decode_sec": 0.094,
+    "transcribe_sec": 21.382,
+    "wall_sec": 21.566,
+    "realtime_factor": 0.061
+  }
+}

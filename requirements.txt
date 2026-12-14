@@ -1,0 +1,4 @@
+faster-whisper==1.2.1
+ctranslate2==4.9.3
+av==17.1.0
+numpy>=1.26

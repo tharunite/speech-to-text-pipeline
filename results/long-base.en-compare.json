@@ -1,0 +1,128 @@
+{
+  "chunked": {
+    "wer": 0.163,
+    "ref_words": 810,
+    "substitutions": 50,
+    "deletions": 62,
+    "insertions": 20,
+    "duration_sec": 355.71,
+    "chunks": 14,
+    "wall_sec": 28.997,
+    "realtime_factor": 0.082,
+    "first_errors": [
+      {
+        "type": "sub",
+        "ref": "grave",
+        "hyp": "grieved"
+      },
+      {
+        "type": "sub",
+        "ref": "leightons",
+        "hyp": "laytons"
+      },
+      {
+        "type": "sub",
+        "ref": "linnells",
+        "hyp": "lynilles"
+      },
+      {
+        "type": "del",
+        "ref": "at",
+        "hyp": null
+      },
+      {
+        "type": "sub",
+        "ref": "em",
+        "hyp": "atom"
+      },
+      {
+        "type": "ins",
+        "ref": null,
+        "hyp": "with"
+      },
+      {
+        "type": "sub",
+        "ref": "idylls",
+        "hyp": "it"
+      },
+      {
+        "type": "sub",
+        "ref": "are",
+        "hyp": "all"
+      },
+      {
+        "type": "sub",
+        "ref": "national",
+        "hyp": "international"
+      },
+      {
+        "type": "sub",
+        "ref": "birket",
+        "hyp": "birkett"
+      }
+    ]
+  },
+  "single-pass": {
+    "wer": 0.1148,
+    "ref_words": 810,
+    "substitutions": 52,
+    "deletions": 37,
+    "insertions": 4,
+    "duration_sec": 355.71,
+    "chunks": 1,
+    "wall_sec": 18.171,
+    "realtime_factor": 0.051,
+    "first_errors": [
+      {
+        "type": "sub",
+        "ref": "grave",
+        "hyp": "grieved"
+      },
+      {
+        "type": "sub",
+        "ref": "leightons",
+        "hyp": "laytons"
+      },
+      {
+        "type": "sub",
+        "ref": "linnells",
+        "hyp": "lynilles"
+      },
+      {
+        "type": "del",
+        "ref": "at",
+        "hyp": null
+      },
+      {
+        "type": "sub",
+        "ref": "em",
+        "hyp": "atom"
+      },
+      {
+        "type": "sub",
+        "ref": "idylls",
+        "hyp": "idols"
+      },
+      {
+        "type": "sub",
+        "ref": "birket",
+        "hyp": "burkett"
+      },
+      {
+        "type": "sub",
+        "ref": "shampooer",
+        "hyp": "shampoo"
+      },
+      {
+        "type": "sub",
+        "ref": "in",
+        "hyp": "or"
+      },
+      {
+        "type": "del",
+        "ref": "on",
+        "hyp": null
+      }
+    ]
+  }
+}

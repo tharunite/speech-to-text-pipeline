@@ -1,0 +1,486 @@
+{
+  "model": "small.en",
+  "beam_size": 5,
+  "generated_at": "2026-12-14T16:50:10+0530",
+  "rows": [
+    {
+      "set": "clean-read",
+      "condition": "clean",
+      "files": 10,
+      "ref_words": 254,
+      "wer": 0.0591,
+      "substitutions": 11,
+      "deletions": 2,
+      "insertions": 2,
+      "mean_rtf": 0.337,
+      "wer_ci95": [
+        0.015,
+        0.0941
+      ],
+      "per_file": [
+        {
+          "id": "1272-128104-0000",
+          "wer": 0.0,
+          "ref_words": 17,
+          "errors": [],
+          "hypothesis": "Mr. Quilter is the apostle of the middle classes, and we are glad to welcome his gospel.",
+          "reference": "MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL"
+        },
+        {
+          "id": "1272-128104-0001",
+          "wer": 0.0,
+          "ref_words": 10,
+          "errors": [],
+          "hypothesis": "Nor is Mr. Quilter's manner less interesting than his matter.\"",
+          "reference": "NOR IS MISTER QUILTER'S MANNER LESS INTERESTING THAN HIS MATTER"
+        },
+        {
+          "id": "1272-128104-0002",
+          "wer": 0.0,
+          "ref_words": 32,
+          "errors": [],
+          "hypothesis": "He tells us that at this festive season of the year, with Christmas and roast beef looming\nbefore us, similes drawn from eating and its results occur most readily to the mind.",
+          "reference": "HE TELLS US THAT AT THIS FESTIVE SEASON OF THE YEAR WITH CHRISTMAS AND ROAST BEEF LOOMING BEFORE US SIMILES DRAWN FROM EATING AND ITS RESULTS OCCUR MOST READILY TO THE MIND"
+        },
+        {
+          "id": "1272-128104-0003",
+          "wer": 0.0417,
+          "ref_words": 24,
+          "errors": [
+            {
+              "type": "sub",
+              "ref": "leightons",
+              "hyp": "laytons"
+            }
+          ],
+          "hypothesis": "He has grave doubts whether Sir Frederick Layton's work is really Greek after all,\nand can discover in it but little of rocky Ithaca.",
+          "reference": "HE HAS GRAVE DOUBTS WHETHER SIR FREDERICK LEIGHTON'S WORK IS REALLY GREEK AFTER ALL AND CAN DISCOVER IN IT BUT LITTLE OF ROCKY ITHACA"
+        },
+        {
+          "id": "1272-128104-0004",
+          "wer": 0.1324,
+          "ref_words": 68,
+          "errors": [
+            {
+              "type": "sub",
+              "ref": "linnells",
+              "hyp": "lanells"
+            },
+            {
+              "type": "del",
+              "ref": "at",
+              "hyp": null
+            },
+            {
+              "type": "sub",
+              "ref": "em",
+              "hyp": "adam"
+            },
+            {
+              "type": "sub",
+              "ref": "idylls",
+              "hyp": "idols"
+            },
+            {
+              "type": "sub",
+              "ref": "birket",
+              "hyp": "birkett"
+            },
+            {
+              "type": "sub",
+              "ref": "carker",
+              "hyp": "karker"
+            },
+            {
+              "type": "ins",
+              "ref": null,
+              "hyp": "shampoo"
+            },
+            {
+              "type": "ins",
+              "ref": null,
+              "hyp": "who"
+            }
+          ],
+          "hypothesis": "Lanell's pictures are a sort of up guards and Adam paintings, and Mason's exquisite\nIdols are as national as a jingo poem.\nMr. Birkett fosters landscapes, smile at one much in the same way that Mr. Karker used\nto flash his teeth.\nAnd Mr. John Collier gives his sitter a cheerful slap on the back before he says, like a shampoo\nwho were in a Turkish bath.\nNext man.",
+          "reference": "LINNELL'S PICTURES ARE A SORT OF UP GUARDS AND AT EM PAINTINGS AND MASON'S EXQUISITE IDYLLS ARE AS NATIONAL AS A JINGO POEM MISTER BIRKET FOSTER'S LANDSCAPES SMILE AT ONE MUCH IN THE SAME WAY THAT MISTER CARKER USED TO FLASH HIS TEETH AND MISTER JOHN COLLIER GIVES HIS SITTER A CHEERFUL SLAP ON THE BACK BEFORE HE SAYS LIKE A SHAMPOOER IN A TURKISH BATH NEXT MAN"
+        },
+        {
+          "id": "1272-128104-0005",
+          "wer": 0.0556,
+          "ref_words": 18,
+          "errors": [
+            {
+              "type": "sub",
+              "ref": "in",
+              "hyp": "an"
+            }
+          ],
+          "hypothesis": "It is obviously unnecessary for us to point out how luminous these criticisms are, how\ndelicate an expression.",
+          "reference": "IT IS OBVIOUSLY UNNECESSARY FOR US TO POINT OUT HOW LUMINOUS THESE CRITICISMS ARE HOW DELICATE IN EXPRESSION"
+        },
+        {
+          "id": "1272-128104-0006",
+          "wer": 0.0,
+          "ref_words": 12,
+          "errors": [],
+          "hypothesis": "On the general principles of art, Mr. Quilter writes with equal lucidity.",
+          "reference": "ON THE GENERAL PRINCIPLES OF ART MISTER QUILTER WRITES WITH EQUAL LUCIDITY"
+        },
+        {
+          "id": "1272-128104-0007",
+          "wer": 0.0526,
+          "ref_words": 19,
+          "errors": [
+            {
+              "type": "sub",
+              "ref": "fact",
+              "hyp": "factor"
+            }
+          ],
+          "hypothesis": "Painting, he tells us, is of a different quality to mathematics, and finish in art is adding\nmore factor.",
+          "reference": "PAINTING HE TELLS US IS OF A DIFFERENT QUALITY TO MATHEMATICS AND FINISH IN ART IS ADDING MORE FACT"
+        },
+        {
+          "id": "1272-128104-0008",
+          "wer": 0.0,
+          "ref_words": 11,
+          "errors": [],
+          "hypothesis": "As for etchings, they are of two kinds, British and foreign.",
+          "reference": "AS FOR ETCHINGS THEY ARE OF TWO KINDS BRITISH AND FOREIGN"
+        },
+        {
+          "id": "1272-128104-0009",
+          "wer": 0.0698,
+          "ref_words": 43,
+          "errors": [
+            {
+              "type": "sub",
+              "ref": "the",
+              "hyp": "a"
+            },
+            {
+              "type": "del",
+              "ref": "michael",
+              "hyp": null
+            },
+            {
+              "type": "sub",
+              "ref": "angelo",
+              "hyp": "michelangelo"
+            }
+          ],
+          "hypothesis": "He laments most bitterly the divorce that has been made between decorative art and what\nwe usually call pictures, makes a customary appeal to the Last Judgment, and reminds us\nthat in the great days of art Michelangelo was the furnishing upholsterer.",
+          "reference": "HE LAMENTS MOST BITTERLY THE DIVORCE THAT HAS BEEN MADE BETWEEN DECORATIVE ART AND WHAT WE USUALLY CALL PICTURES MAKES THE CUSTOMARY APPEAL TO THE LAST JUDGMENT AND REMINDS US THAT IN THE GREAT DAYS OF ART MICHAEL ANGELO WAS THE FURNISHING UPHOLSTERER"
+        }
+      ]
+    },
+    {
+      "set": "meeting",
+      "condition": "clean",
+      "files": 10,
+      "ref_words": 151,
+      "wer": 0.2649,
+      "substitutions": 7,
+      "deletions": 22,
+      "insertions": 11,
+      "mean_rtf": 0.548,
+      "wer_ci95": [
+        0.1687,
+        0.3852
+      ],
+      "per_file": [
+        {
+          "id": "ami-AMI_EN2002a_H02_FEO072_0064139_0064653",
+          "wer": 0.2105,
+          "ref_words": 19,
+          "errors": [
+            {
+              "type": "del",
+              "ref": "click",
+              "hyp": null
+            },
+            {
+              "type": "del",
+              "ref": "on",
+              "hyp": null
+            },
+            {
+              "type": "del",
+              "ref": "you",
+              "hyp": null
+            },
+            {
+              "type": "del",
+              "ref": "know",
+              "hyp": null
+            }
+          ],
+          "hypothesis": "you open the window, you read through it, you might close it again straight away.",
+          "reference": "YOU OPEN THE WINDOW YOU READ THROUGH IT YOU MIGHT CLICK ON YOU KNOW CLOSE IT AGAIN STRAIGHT AWAY"
+        },
+        {
+          "id": "ami-AMI_EN2002a_H01_FEO070_0114347_0114848",
+          "wer": 0.1333,
+          "ref_words": 15,
+          "errors": [
+            {
+              "type": "del",
+              "ref": "on",
+              "hyp": null
+            },
+            {
+              "type": "del",
+              "ref": "your",
+              "hyp": null
+            }
+          ],
+          "hypothesis": "I mean, if you already started on doing stuff, I guess we can.",
+          "reference": "I MEAN IF YOU ALREADY STARTED ON ON DOING YOUR STUFF I GUESS WE CAN"
+        },
+        {
+          "id": "ami-AMI_EN2002a_H02_FEO072_0032731_0033237",
+          "wer": 0.1818,
+          "ref_words": 22,
+          "errors": [
+            {
+              "type": "del",
+              "ref": "we",
+              "hyp": null
+            },
+            {
+              "type": "del",
+              "ref": "dont",
+              "hyp": null
+            },
+            {
+              "type": "sub",
+              "ref": "with",
+              "hyp": "for"
+            },
+            {
+              "type": "sub",
+              "ref": "it",
+              "hyp": "that"
+            }
+          ],
+          "hypothesis": "We're not actually sure what the user wants for that, but it's interesting, so why not give it to him?",
+          "reference": "WE DON'T WE'RE NOT ACTUALLY SURE WHAT THE USER WANTS WITH IT BUT IT'S INTERESTING SO WHY NOT GIVE IT TO HIM"
+        },
+        {
+          "id": "ami-AMI_EN2002a_H00_MEE073_0063079_0063650",
+          "wer": 0.3158,
+          "ref_words": 19,
+          "errors": [
+            {
+              "type": "del",
+              "ref": "two",
+              "hyp": null
+            },
+            {
+              "type": "del",
+              "ref": "or",
+              "hyp": null
+            },
+            {
+              "type": "del",
+              "ref": "whatever",
+              "hyp": null
+            },
+            {
+              "type": "del",
+              "ref": "dialogue",
+              "hyp": null
+            },
+            {
+              "type": "sub",
+              "ref": "acts",
+              "hyp": "dialogax"
+            },
+            {
+              "type": "sub",
+              "ref": "characterisations",
+              "hyp": "organization"
+            }
+          ],
+          "hypothesis": "probably just two or three of whatever they're looking at,\nlike Dialogax to whatever organization.",
+          "reference": "PROBABLY JUST TWO OR TWO OR THREE OF WHATEVER WHATEVER THEY'RE LOOKING AT LIKE DIALOGUE ACTS TO WHATEVER CHARACTERISATIONS"
+        },
+        {
+          "id": "ami-AMI_EN2002a_H03_MEE071_0117355_0118027",
+          "wer": 1.0,
+          "ref_words": 8,
+          "errors": [
+            {
+              "type": "ins",
+              "ref": null,
+              "hyp": "i"
+            },
+            {
+              "type": "ins",
+              "ref": null,
+              "hyp": "mean"
+            },
+            {
+              "type": "ins",
+              "ref": null,
+              "hyp": "this"
+            },
+            {
+              "type": "ins",
+              "ref": null,
+              "hyp": "weeks"
+            },
+            {
+              "type": "ins",
+              "ref": null,
+              "hyp": "only"
+            },
+            {
+              "type": "ins",
+              "ref": null,
+              "hyp": "two"
+            },
+            {
+              "type": "ins",
+              "ref": null,
+              "hyp": "days"
+            },
+            {
+              "type": "ins",
+              "ref": null,
+              "hyp": "long"
+            }
+          ],
+          "hypothesis": "But, I mean, this week's only two days long.\nWell, whatever it was last week then.",
+          "reference": "BUT WELL WHATEVER IT WAS LAST WEEK THEN"
+        },
+        {
+          "id": "ami-AMI_EN2002a_H01_FEO070_0069723_0070329",
+          "wer": 0.0714,
+          "ref_words": 14,
+          "errors": [
+            {
+              "type": "del",
+              "ref": "uh",
+              "hyp": null
+            }
+          ],
+          "hypothesis": "Yeah, change the contents of the same window,\nlike from transcription to summary.",
+          "reference": "YEAH UH CHANGE THE CONTENTS OF THE SAME WINDOW LIKE FROM TRANSCRIPTION TO SUMMARY"
+        },
+        {
+          "id": "ami-AMI_EN2002a_H00_MEE073_0089197_0089641",
+          "wer": 0.1429,
+          "ref_words": 14,
+          "errors": [
+            {
+              "type": "del",
+              "ref": "the",
+              "hyp": null
+            },
+            {
+              "type": "del",
+              "ref": "yeah",
+              "hyp": null
+            }
+          ],
+          "hypothesis": "Actually, is the code accessible,\nlike the GUI stuff that you've done?",
+          "reference": "ACTUALLY IS THE CODE ACCESSIBLE LIKE THE THE GUI STUFF THAT YOU'VE DONE YEAH"
+        },
+        {
+          "id": "ami-AMI_EN2002a_H00_MEE073_0047814_0048253",
+          "wer": 0.4375,
+          "ref_words": 16,
+          "errors": [
+            {
+              "type": "del",
+              "ref": "so",
+              "hyp": null
+            },
+            {
+              "type": "del",
+              "ref": "if",
+              "hyp": null
+            },
+            {
+              "type": "del",
+              "ref": "theres",
+              "hyp": null
+            },
+            {
+              "type": "del",
+              "ref": "a",
+              "hyp": null
+            },
+            {
+              "type": "del",
+              "ref": "de",
+              "hyp": null
+            },
+            {
+              "type": "ins",
+              "ref": null,
+              "hyp": "thank"
+            },
+            {
+              "type": "ins",
+              "ref": null,
+              "hyp": "you"
+            }
+          ],
+          "hypothesis": "So it'll be a choice from the menu, but yeah, exactly.\nThank you.",
+          "reference": "SO IF THERE'S A DE SO IT'LL BE A CHOICE FROM THE MENU BUT YEAH EXACTLY"
+        },
+        {
+          "id": "ami-AMI_EN2002a_H01_FEO070_0166778_0167381",
+          "wer": 0.4444,
+          "ref_words": 9,
+          "errors": [
+            {
+              "type": "del",
+              "ref": "due",
+              "hyp": null
+            },
+            {
+              "type": "sub",
+              "ref": "on",
+              "hyp": "june"
+            },
+            {
+              "type": "sub",
+              "ref": "twenty",
+              "hyp": "23rd"
+            },
+            {
+              "type": "sub",
+              "ref": "third",
+              "hyp": "of"
+            }
+          ],
+          "hypothesis": "The progress report is June 23rd of February.",
+          "reference": "THE PROGRESS REPORT IS DUE ON TWENTY THIRD FEBRUARY"
+        },
+        {
+          "id": "ami-AMI_EN2002a_H00_MEE073_0160782_0161336",
+          "wer": 0.1333,
+          "ref_words": 15,
+          "errors": [
+            {
+              "type": "ins",
+              "ref": null,
+              "hyp": "a"
+            },
+            {
+              "type": "del",
+              "ref": "search",
+              "hyp": null
+            }
+          ],
+          "hypothesis": "Well, it'll be, you know, still a limited version of, you know, the next query.",
+          "reference": "WELL IT'LL BE YOU KNOW STILL LIMITED VERSION OF YOU KNOW THE NEXT QUERY SEARCH"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "target_sec": 15.0,
+    "chunks": 35,
+    "wer": 0.179,
+    "wall_sec": 37.825,
+    "realtime_factor": 0.106
+  },
+  {
+    "target_sec": 30.0,
+    "chunks": 14,
+    "wer": 0.163,
+    "wall_sec": 0.184,
+    "realtime_factor": 0.001
+  },
+  {
+    "target_sec": 60.0,
+    "chunks": 7,
+    "wer": 0.2148,
+    "wall_sec": 21.566,
+    "realtime_factor": 0.061
+  }
+]
